@@ -1,28 +1,83 @@
 import pymupdf
 import json
+from pathlib import Path
 
-pdf_path = "data/Electronics_Reference_Pack.pdf"
+DATA_DIR = Path("data")
 
-doc = pymupdf.open(pdf_path)
+BOOKS = {
+    "Fiore_DC_Electrical_Circuit_Analysis.pdf":
+        "DC Electrical Circuit Analysis - James M. Fiore",
+
+    "Fiore_Semiconductor_Devices.pdf":
+        "Semiconductor Devices - James M. Fiore"
+}
 
 pages = []
+total_pdf_pages = 0
+total_skipped = 0
 
-for i, page in enumerate(doc):
+# Validate all files before extraction
+for filename in BOOKS:
+    if not (DATA_DIR / filename).is_file():
+        raise FileNotFoundError(
+            f"Missing PDF: {filename}"
+        )
 
-    text = page.get_text()
+for filename, book_name in BOOKS.items():
 
-    page_data = {
-        "book": "Electronics Reference Pack",
-        "page": i + 1,
-        "text": text
-    }
+    pdf_path = DATA_DIR / filename
 
-    pages.append(page_data)
+    print(f"\nExtracting: {book_name}")
 
-doc.close()
+    extracted = 0
+    skipped = 0
 
-with open("data/pages.json", "w", encoding="utf-8") as file:
-    json.dump(pages, file, indent=4, ensure_ascii=False)
+    with pymupdf.open(pdf_path) as doc:
 
-print("Extraction completed!")
-print("Total pages extracted:", len(pages))
+        total_pdf_pages += len(doc)
+
+        for i, page in enumerate(doc):
+
+            text = page.get_text(sort=True).strip()
+
+            if not text:
+                skipped += 1
+                continue
+
+            page_data = {
+                "book": book_name,
+                "filename": filename,
+                "page": i + 1,
+                "text": text
+            }
+
+            pages.append(page_data)
+            extracted += 1
+
+        print("Total PDF pages:", len(doc))
+        print("Extracted pages:", extracted)
+        print("Skipped pages:", skipped)
+
+        total_skipped += skipped
+
+if not pages:
+    raise ValueError("No text extracted from PDFs")
+
+with open(
+    DATA_DIR / "pages.json",
+    "w",
+    encoding="utf-8"
+) as file:
+
+    json.dump(
+        pages,
+        file,
+        indent=4,
+        ensure_ascii=False
+    )
+
+print("\nExtraction completed!")
+print("Total books:", len(BOOKS))
+print("Total PDF pages:", total_pdf_pages)
+print("Extracted pages:", len(pages))
+print("Skipped pages:", total_skipped)

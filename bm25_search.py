@@ -1,37 +1,46 @@
-import json
 import re
+import unicodedata
 import numpy as np
 from rank_bm25 import BM25Okapi
-
-# Load chunks
-with open("data/chunks.json", "r", encoding="utf-8") as file:
-    chunks = json.load(file)
+from search import chunks
 
 
-# Convert text into individual words
 def tokenize(text):
-    return re.findall(r"\w+", text.lower())
+
+    text = unicodedata.normalize("NFKC", text)
+
+    text = text.lower()
+
+    text = text.replace("ω", "ohm")
+    text = text.replace("μ", "u")
+
+    # Separate numbers from units
+    text = re.sub(
+        r"(?<=\d)(?=[a-z])",
+        " ",
+        text
+    )
+
+    return re.findall(r"\w+", text)
 
 
-# Tokenize all chunks
 tokenized_chunks = [
     tokenize(chunk["text"])
     for chunk in chunks
 ]
 
-# Create BM25 index
 bm25 = BM25Okapi(tokenized_chunks)
 
 
 def keyword_search(question, top_k=5):
 
-    # Tokenize the question
     tokens = tokenize(question)
 
-    # Calculate BM25 scores
+    if not tokens or top_k <= 0:
+        return []
+
     scores = bm25.get_scores(tokens)
 
-    # Sort scores in descending order
     indices = np.argsort(scores)[::-1][:top_k]
 
     results = []
@@ -51,19 +60,12 @@ def keyword_search(question, top_k=5):
 
 if __name__ == "__main__":
 
-    while True:
+    question = input("Ask a question: ")
 
-        question = input("\nAsk a question: ")
-
-        if question.lower() == "exit":
-            break
-
-        results = keyword_search(question)
-
-        for i, result in enumerate(results):
-
-            print(f"\n--- Result {i + 1} ---")
-            print("Book:", result["book"])
-            print("Page:", result["page"])
-            print("Score:", round(result["score"], 4))
-            print("Text:", result["text"])
+    for result in keyword_search(question):
+        print(
+            result["book"],
+            result["page"],
+            round(result["score"], 4)
+        )
+        print(result["text"], "\n")
