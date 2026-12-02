@@ -7,12 +7,17 @@ from search import chunks
 
 def tokenize(text):
 
+    # Preserve distinction before normalization
+    text = text.replace("Ω", "ohm")
+    text = text.replace("Ω", "ohm")
+    text = text.replace("ω", "angularfrequency")
+
     text = unicodedata.normalize("NFKC", text)
 
     text = text.lower()
 
-    text = text.replace("ω", "ohm")
     text = text.replace("μ", "u")
+    text = text.replace("µ", "u")
 
     # Separate numbers from units
     text = re.sub(
@@ -22,14 +27,6 @@ def tokenize(text):
     )
 
     return re.findall(r"\w+", text)
-
-
-tokenized_chunks = [
-    tokenize(chunk["text"])
-    for chunk in chunks
-]
-
-bm25 = BM25Okapi(tokenized_chunks)
 
 
 def keyword_search(question, top_k=5):
