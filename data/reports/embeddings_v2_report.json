@@ -1,0 +1,14 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "device": "cpu",
+  "total_embeddings": 1419,
+  "dimensions": 384,
+  "dtype": "float32",
+  "normalized": true,
+  "maximum_input_tokens": 477,
+  "batch_size": 32,
+  "embedding_time_seconds": 144.69,
+  "embeddings_per_second": 9.81,
+  "file_size_mib": 2.079,
+  "total_time_seconds": 148.63
+}

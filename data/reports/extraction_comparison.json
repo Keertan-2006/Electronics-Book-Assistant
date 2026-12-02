@@ -1,0 +1,282 @@
+{
+    "summary": {
+        "total_pages": 8,
+        "average_similarity": 90.68,
+        "pymupdf4llm": {
+            "characters": 17201,
+            "words": 2863,
+            "markdown_tables": 1,
+            "latex_expressions": 0,
+            "replacement_characters": 0,
+            "repeated_words": 2
+        },
+        "marker": {
+            "characters": 17619,
+            "words": 3179,
+            "markdown_tables": 5,
+            "latex_expressions": 43,
+            "replacement_characters": 0,
+            "repeated_words": 4
+        }
+    },
+    "page_comparisons": [
+        {
+            "page": 47,
+            "similarity_percent": 91.72,
+            "pymupdf4llm": {
+                "characters": 2130,
+                "words": 343,
+                "markdown_tables": 1,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {
+                    "<!-- Start of picture text -->": 2
+                },
+                "technical_symbols": {
+                    "Ω": 1
+                },
+                "replacement_characters": 0
+            },
+            "marker": {
+                "characters": 2072,
+                "words": 356,
+                "markdown_tables": 1,
+                "latex_expressions": 2,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {
+                    "Ω": 1
+                },
+                "replacement_characters": 0
+            },
+            "word_difference": 13,
+            "character_difference": -58,
+            "book": "Fiore_DC_Electrical_Circuit_Analysis"
+        },
+        {
+            "page": 181,
+            "similarity_percent": 90.64,
+            "pymupdf4llm": {
+                "characters": 3045,
+                "words": 503,
+                "markdown_tables": 0,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "marker": {
+                "characters": 3299,
+                "words": 610,
+                "markdown_tables": 1,
+                "latex_expressions": 16,
+                "repeated_words": [
+                    "M"
+                ],
+                "repeated_lines": {},
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "word_difference": 107,
+            "character_difference": 254,
+            "book": "Fiore_DC_Electrical_Circuit_Analysis"
+        },
+        {
+            "page": 182,
+            "similarity_percent": 94.31,
+            "pymupdf4llm": {
+                "characters": 2636,
+                "words": 446,
+                "markdown_tables": 0,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "marker": {
+                "characters": 2714,
+                "words": 501,
+                "markdown_tables": 0,
+                "latex_expressions": 10,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "word_difference": 55,
+            "character_difference": 78,
+            "book": "Fiore_DC_Electrical_Circuit_Analysis"
+        },
+        {
+            "page": 185,
+            "similarity_percent": 79.24,
+            "pymupdf4llm": {
+                "characters": 740,
+                "words": 115,
+                "markdown_tables": 0,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "marker": {
+                "characters": 1124,
+                "words": 184,
+                "markdown_tables": 1,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {
+                    "» DC operating point": 2
+                },
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "word_difference": 69,
+            "character_difference": 384,
+            "book": "Fiore_DC_Electrical_Circuit_Analysis"
+        },
+        {
+            "page": 47,
+            "similarity_percent": 95.89,
+            "pymupdf4llm": {
+                "characters": 2597,
+                "words": 421,
+                "markdown_tables": 0,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "marker": {
+                "characters": 2545,
+                "words": 417,
+                "markdown_tables": 2,
+                "latex_expressions": 0,
+                "repeated_words": [
+                    "Diodes"
+                ],
+                "repeated_lines": {
+                    "|-----|---------|-----|-----|-----|": 2
+                },
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "word_difference": -4,
+            "character_difference": -52,
+            "book": "Fiore_Semiconductor_Devices"
+        },
+        {
+            "page": 78,
+            "similarity_percent": 97.97,
+            "pymupdf4llm": {
+                "characters": 2324,
+                "words": 378,
+                "markdown_tables": 0,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "marker": {
+                "characters": 2237,
+                "words": 371,
+                "markdown_tables": 0,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {},
+                "replacement_characters": 0
+            },
+            "word_difference": -7,
+            "character_difference": -87,
+            "book": "Fiore_Semiconductor_Devices"
+        },
+        {
+            "page": 79,
+            "similarity_percent": 89.91,
+            "pymupdf4llm": {
+                "characters": 1717,
+                "words": 287,
+                "markdown_tables": 0,
+                "latex_expressions": 0,
+                "repeated_words": [
+                    "_",
+                    "_"
+                ],
+                "repeated_lines": {
+                    "<!-- Start of picture text -->": 2
+                },
+                "technical_symbols": {
+                    "Ω": 2,
+                    "±": 1,
+                    "−": 3
+                },
+                "replacement_characters": 0
+            },
+            "marker": {
+                "characters": 1571,
+                "words": 295,
+                "markdown_tables": 0,
+                "latex_expressions": 5,
+                "repeated_words": [],
+                "repeated_lines": {},
+                "technical_symbols": {
+                    "Ω": 2,
+                    "±": 1,
+                    "−": 3
+                },
+                "replacement_characters": 0
+            },
+            "word_difference": 8,
+            "character_difference": -146,
+            "book": "Fiore_Semiconductor_Devices"
+        },
+        {
+            "page": 110,
+            "similarity_percent": 85.74,
+            "pymupdf4llm": {
+                "characters": 2012,
+                "words": 370,
+                "markdown_tables": 0,
+                "latex_expressions": 0,
+                "repeated_words": [],
+                "repeated_lines": {
+                    "<!-- Start of picture text -->": 2
+                },
+                "technical_symbols": {
+                    "Ω": 1,
+                    "μ": 1,
+                    "−": 6,
+                    "β": 4
+                },
+                "replacement_characters": 0
+            },
+            "marker": {
+                "characters": 2057,
+                "words": 445,
+                "markdown_tables": 0,
+                "latex_expressions": 10,
+                "repeated_words": [
+                    "0",
+                    "C"
+                ],
+                "repeated_lines": {},
+                "technical_symbols": {
+                    "Ω": 1,
+                    "μ": 1,
+                    "−": 2,
+                    "β": 3
+                },
+                "replacement_characters": 0
+            },
+            "word_difference": 75,
+            "character_difference": 45,
+            "book": "Fiore_Semiconductor_Devices"
+        }
+    ]
+}

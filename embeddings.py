@@ -1,66 +1,234 @@
 import json
 import time
+from pathlib import Path
+
 import numpy as np
+
 from sentence_transformers import SentenceTransformer
 
-MODEL_NAME = "BAAI/bge-small-en-v1.5"
-BATCH_SIZE = 32
 
-start_time = time.perf_counter()
+# ==========================================
+# CONFIGURATION
+# ==========================================
 
-with open("data/chunks.json", "r", encoding="utf-8") as file:
-    chunks = json.load(file)
+DATA_DIR = Path("data")
 
-if not chunks:
-    raise ValueError("No chunks available")
+INPUT_FILE = DATA_DIR / "chunks_v2.json"
 
-model = SentenceTransformer(MODEL_NAME, device="cpu")
+OUTPUT_FILE = DATA_DIR / "embeddings_v2.npy"
 
-texts = [chunk["text"] for chunk in chunks]
-
-# Validate token lengths
-for i, text in enumerate(texts):
-
-    tokens = model.tokenizer(
-        text,
-        add_special_tokens=True,
-        truncation=False,
-        verbose=False
-    )["input_ids"]
-
-    if len(tokens) > model.max_seq_length:
-        raise ValueError(
-            f"Chunk {i} exceeds model token limit"
-        )
-
-print("Token length validation passed")
-
-# Generate embeddings
-embeddings = model.encode(
-    texts,
-    batch_size=BATCH_SIZE,
-    normalize_embeddings=True,
-    show_progress_bar=True,
-    convert_to_numpy=True
+REPORT_FILE = (
+    DATA_DIR / "reports" / "embeddings_v2_report.json"
 )
 
-embeddings = embeddings.astype(np.float32)
+MODEL_NAME = "BAAI/bge-small-en-v1.5"
 
-# Validate embeddings
-if embeddings.shape != (len(chunks), 384):
-    raise ValueError("Unexpected embedding shape")
+BATCH_SIZE = 32
 
-if not np.isfinite(embeddings).all():
-    raise ValueError("Invalid embedding values")
+DEVICE = "cpu"
 
-# Save embeddings
-np.save("data/embeddings.npy", embeddings)
+EXPECTED_DIMENSION = 384
 
-elapsed = time.perf_counter() - start_time
 
-print("\nEmbeddings generated successfully!")
-print("Total chunks:", len(chunks))
-print("Embedding shape:", embeddings.shape)
-print("Data type:", embeddings.dtype)
-print("Size (MB):", round(embeddings.nbytes / 1e6, 2))
-print("Time taken (seconds):", round(elapsed, 2))
+# ==========================================
+# MAIN
+# ==========================================
+
+def main():
+
+    start = time.perf_counter()
+
+    if not INPUT_FILE.exists():
+
+        raise FileNotFoundError(INPUT_FILE)
+
+    with open(
+        INPUT_FILE,
+        "r",
+        encoding="utf-8"
+    ) as file:
+
+        chunks = json.load(file)
+
+    if not chunks:
+
+        raise ValueError("No chunks found.")
+
+    for index, chunk in enumerate(chunks):
+
+        if chunk["id"] != index:
+
+            raise ValueError(
+                "Chunk IDs are not sequential."
+            )
+
+    texts = [
+        chunk["embedding_text"]
+        for chunk in chunks
+    ]
+
+    print(f"Total chunks: {len(texts)}")
+
+    print(f"Loading model: {MODEL_NAME}")
+
+    model = SentenceTransformer(
+        MODEL_NAME,
+        device=DEVICE
+    )
+
+    model.max_seq_length = 512
+
+    print("Validating token lengths...")
+
+    lengths = [
+        len(
+            model.tokenizer.encode(
+                text,
+                add_special_tokens=True
+            )
+        )
+        for text in texts
+    ]
+
+    if max(lengths) > model.max_seq_length:
+
+        raise ValueError(
+            "Embedding input exceeds model limit."
+        )
+
+    print(
+        f"Maximum input tokens: {max(lengths)}"
+    )
+
+    print("\nGenerating embeddings...\n")
+
+    embedding_start = time.perf_counter()
+
+    embeddings = model.encode(
+
+        texts,
+
+        batch_size=BATCH_SIZE,
+
+        show_progress_bar=True,
+
+        normalize_embeddings=True,
+
+        convert_to_numpy=True
+
+    )
+
+    embeddings = np.ascontiguousarray(
+        embeddings,
+        dtype=np.float32
+    )
+
+    embedding_time = (
+        time.perf_counter() - embedding_start
+    )
+
+    expected_shape = (
+        len(chunks),
+        EXPECTED_DIMENSION
+    )
+
+    if embeddings.shape != expected_shape:
+
+        raise ValueError(
+            f"Unexpected shape: {embeddings.shape}"
+        )
+
+    if not np.isfinite(embeddings).all():
+
+        raise ValueError(
+            "Invalid embedding values detected."
+        )
+
+    norms = np.linalg.norm(
+        embeddings,
+        axis=1
+    )
+
+    if not np.allclose(
+        norms,
+        1.0,
+        atol=1e-4
+    ):
+
+        raise ValueError(
+            "Embeddings are not normalized."
+        )
+
+    np.save(
+        OUTPUT_FILE,
+        embeddings
+    )
+
+    report = {
+
+        "model": MODEL_NAME,
+
+        "device": DEVICE,
+
+        "total_embeddings": len(embeddings),
+
+        "dimensions": embeddings.shape[1],
+
+        "dtype": str(embeddings.dtype),
+
+        "normalized": True,
+
+        "maximum_input_tokens": max(lengths),
+
+        "batch_size": BATCH_SIZE,
+
+        "embedding_time_seconds": round(
+            embedding_time,
+            2
+        ),
+
+        "embeddings_per_second": round(
+            len(embeddings) / embedding_time,
+            2
+        ),
+
+        "file_size_mib": round(
+            OUTPUT_FILE.stat().st_size
+            / (1024 ** 2),
+            3
+        ),
+
+        "total_time_seconds": round(
+            time.perf_counter() - start,
+            2
+        )
+
+    }
+
+    REPORT_FILE.parent.mkdir(
+        parents=True,
+        exist_ok=True
+    )
+
+    with open(
+        REPORT_FILE,
+        "w",
+        encoding="utf-8"
+    ) as file:
+
+        json.dump(
+            report,
+            file,
+            indent=2
+        )
+
+    print("\nEMBEDDINGS COMPLETE\n")
+
+    print(json.dumps(report, indent=2))
+
+    print(f"\nSaved: {OUTPUT_FILE}")
+
+
+if __name__ == "__main__":
+
+    main()

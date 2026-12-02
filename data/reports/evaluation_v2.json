@@ -1,0 +1,3407 @@
+{
+  "dataset": "v2",
+  "total_questions": 15,
+  "top_k": 5,
+  "methods": {
+    "Vector only": {
+      "hits": 13,
+      "misses": 2,
+      "hit_at_5": 0.8666666666666667,
+      "mrr_at_5": 0.7833333333333333,
+      "average_latency_seconds": 0.01683871999848634,
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "What is the relationship between resistance and conductance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            47
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.013908599998103455,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 47,
+              "chunk_id": 101,
+              "relevant": true,
+              "score": 0.7500317096710205
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 112,
+              "chunk_id": 219,
+              "relevant": false,
+              "score": 0.745599627494812
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 48,
+              "chunk_id": 102,
+              "relevant": false,
+              "score": 0.7332658767700195
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 49,
+              "chunk_id": 107,
+              "relevant": false,
+              "score": 0.7263978123664856
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 49,
+              "chunk_id": 105,
+              "relevant": false,
+              "score": 0.7177882790565491
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "question": "Explain the relationship between voltage, current and resistance according to Ohm's law.",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            78,
+            79
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.018524200000683777,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 79,
+              "chunk_id": 168,
+              "relevant": true,
+              "score": 0.7901003360748291
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 123,
+              "chunk_id": 235,
+              "relevant": false,
+              "score": 0.7843669056892395
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 78,
+              "chunk_id": 167,
+              "relevant": true,
+              "score": 0.7690046429634094
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 81,
+              "chunk_id": 170,
+              "relevant": false,
+              "score": 0.7658722400665283
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 83,
+              "chunk_id": 174,
+              "relevant": false,
+              "score": 0.7649838924407959
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "question": "What does Kirchhoff's Voltage Law state?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            82
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.25,
+          "latency_seconds": 0.01701489998959005,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 223,
+              "relevant": false,
+              "score": 0.7904478311538696
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 96,
+              "chunk_id": 198,
+              "relevant": false,
+              "score": 0.7406190037727356
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 127,
+              "chunk_id": 244,
+              "relevant": false,
+              "score": 0.7218957543373108
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 82,
+              "chunk_id": 171,
+              "relevant": true,
+              "score": 0.7128047347068787
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 334,
+              "chunk_id": 576,
+              "relevant": false,
+              "score": 0.6980785131454468
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "question": "How does Kirchhoff's Current Law apply to a circuit node?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            115
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.016281799995340407,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 223,
+              "relevant": true,
+              "score": 0.8593989014625549
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 127,
+              "chunk_id": 244,
+              "relevant": false,
+              "score": 0.8132832646369934
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 215,
+              "chunk_id": 378,
+              "relevant": false,
+              "score": 0.7839099764823914
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 116,
+              "chunk_id": 226,
+              "relevant": false,
+              "score": 0.7613922357559204
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 8,
+              "chunk_id": 10,
+              "relevant": false,
+              "score": 0.7525050640106201
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "question": "How can a linear DC network be replaced by a voltage source and series resistance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            181
+          ],
+          "hit": 0,
+          "reciprocal_rank": 0.0,
+          "latency_seconds": 0.01766670000506565,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 197,
+              "chunk_id": 357,
+              "relevant": false,
+              "score": 0.825697124004364
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 358,
+              "relevant": false,
+              "score": 0.8006604909896851
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 359,
+              "relevant": false,
+              "score": 0.7880500555038452
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 140,
+              "chunk_id": 262,
+              "relevant": false,
+              "score": 0.7817202806472778
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 175,
+              "chunk_id": 320,
+              "relevant": false,
+              "score": 0.7752480506896973
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "question": "How do you determine the Norton equivalent current and resistance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            187
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.01374710000527557,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 187,
+              "chunk_id": 342,
+              "relevant": true,
+              "score": 0.8279785513877869
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 206,
+              "chunk_id": 367,
+              "relevant": false,
+              "score": 0.7988284230232239
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 207,
+              "chunk_id": 368,
+              "relevant": false,
+              "score": 0.7967298030853271
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 187,
+              "chunk_id": 343,
+              "relevant": true,
+              "score": 0.7838895320892334
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 358,
+              "relevant": false,
+              "score": 0.7628423571586609
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "question": "Under what condition does a resistive load receive maximum power?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            188,
+            189,
+            190
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.018019299997831695,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 188,
+              "chunk_id": 345,
+              "relevant": true,
+              "score": 0.767498254776001
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 188,
+              "chunk_id": 344,
+              "relevant": true,
+              "score": 0.7635612487792969
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 204,
+              "chunk_id": 978,
+              "relevant": false,
+              "score": 0.7404440641403198
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 208,
+              "chunk_id": 369,
+              "relevant": false,
+              "score": 0.7392281293869019
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 190,
+              "chunk_id": 348,
+              "relevant": true,
+              "score": 0.7388436794281006
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "question": "How does forward bias allow current to flow through a PN junction?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            31,
+            32
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.01691469999786932,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 31,
+              "chunk_id": 702,
+              "relevant": true,
+              "score": 0.8352984189987183
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 34,
+              "chunk_id": 706,
+              "relevant": false,
+              "score": 0.8009033203125
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 703,
+              "relevant": true,
+              "score": 0.7993935346603394
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 93,
+              "chunk_id": 809,
+              "relevant": false,
+              "score": 0.7755180597305298
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 73,
+              "chunk_id": 773,
+              "relevant": false,
+              "score": 0.7694059610366821
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "question": "What happens to the depletion region when a PN junction is reverse biased?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            32
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.017426399994292296,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 703,
+              "relevant": true,
+              "score": 0.8154264688491821
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 30,
+              "chunk_id": 700,
+              "relevant": false,
+              "score": 0.7780978679656982
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 55,
+              "chunk_id": 741,
+              "relevant": false,
+              "score": 0.7561265230178833
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 34,
+              "chunk_id": 706,
+              "relevant": false,
+              "score": 0.7544063925743103
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 111,
+              "chunk_id": 841,
+              "relevant": false,
+              "score": 0.7497689723968506
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "question": "Why is a Zener diode normally operated in reverse breakdown?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            47
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.019247200005338527,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 47,
+              "chunk_id": 726,
+              "relevant": true,
+              "score": 0.8351279497146606
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 56,
+              "chunk_id": 743,
+              "relevant": false,
+              "score": 0.820536732673645
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 781,
+              "relevant": false,
+              "score": 0.8141801953315735
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 35,
+              "chunk_id": 707,
+              "relevant": false,
+              "score": 0.8023587465286255
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 47,
+              "chunk_id": 727,
+              "relevant": true,
+              "score": 0.7759515643119812
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "question": "Explain the operation of a half-wave rectifier during positive and negative input cycles.",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            64
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.013327300010132603,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 64,
+              "chunk_id": 756,
+              "relevant": true,
+              "score": 0.7969963550567627
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 771,
+              "relevant": false,
+              "score": 0.7898304462432861
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 65,
+              "chunk_id": 758,
+              "relevant": false,
+              "score": 0.7865239977836609
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 86,
+              "chunk_id": 798,
+              "relevant": false,
+              "score": 0.7678288817405701
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 86,
+              "chunk_id": 797,
+              "relevant": false,
+              "score": 0.7642033100128174
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "question": "What are the advantages of full-wave rectification over half-wave rectification?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            72
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 0.01881499998853542,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 64,
+              "chunk_id": 757,
+              "relevant": false,
+              "score": 0.7974717617034912
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 770,
+              "relevant": true,
+              "score": 0.7914536595344543
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 771,
+              "relevant": true,
+              "score": 0.7911988496780396
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 68,
+              "chunk_id": 765,
+              "relevant": false,
+              "score": 0.7454045414924622
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 73,
+              "chunk_id": 772,
+              "relevant": false,
+              "score": 0.7407016158103943
+            }
+          ]
+        },
+        {
+          "id": "Q13",
+          "question": "How does a Zener regulator stabilize the output voltage of a rectifier?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            78,
+            79
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.01923740000347607,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 781,
+              "relevant": true,
+              "score": 0.8412984609603882
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 111,
+              "chunk_id": 840,
+              "relevant": false,
+              "score": 0.836874783039093
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 79,
+              "chunk_id": 782,
+              "relevant": true,
+              "score": 0.7984142899513245
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 780,
+              "relevant": true,
+              "score": 0.7822364568710327
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 110,
+              "chunk_id": 839,
+              "relevant": false,
+              "score": 0.7770830392837524
+            }
+          ]
+        },
+        {
+          "id": "Q14",
+          "question": "Why does variation in transistor beta affect collector current and thermal stability?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            104
+          ],
+          "hit": 0,
+          "reciprocal_rank": 0.0,
+          "latency_seconds": 0.015568699993309565,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 103,
+              "chunk_id": 825,
+              "relevant": false,
+              "score": 0.8368266820907593
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 106,
+              "chunk_id": 831,
+              "relevant": false,
+              "score": 0.8092776536941528
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 118,
+              "chunk_id": 853,
+              "relevant": false,
+              "score": 0.7902520895004272
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 130,
+              "chunk_id": 873,
+              "relevant": false,
+              "score": 0.7770151495933533
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 132,
+              "chunk_id": 875,
+              "relevant": false,
+              "score": 0.776624321937561
+            }
+          ]
+        },
+        {
+          "id": "Q15",
+          "question": "Why is DC biasing necessary for BJT amplifiers?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            116,
+            117
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.0168814999924507,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 848,
+              "relevant": true,
+              "score": 0.8581866025924683
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 849,
+              "relevant": true,
+              "score": 0.8520832657814026
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 879,
+              "relevant": false,
+              "score": 0.8247829675674438
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 246,
+              "chunk_id": 1039,
+              "relevant": false,
+              "score": 0.8010246753692627
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 299,
+              "chunk_id": 1124,
+              "relevant": false,
+              "score": 0.7964823246002197
+            }
+          ]
+        }
+      ]
+    },
+    "BM25 only": {
+      "hits": 12,
+      "misses": 3,
+      "hit_at_5": 0.8,
+      "mrr_at_5": 0.58,
+      "average_latency_seconds": 0.005799506664819394,
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "What is the relationship between resistance and conductance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            47
+          ],
+          "hit": 0,
+          "reciprocal_rank": 0.0,
+          "latency_seconds": 0.005347400001483038,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 68,
+              "chunk_id": 146,
+              "relevant": false,
+              "score": 25.919310511072023
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 301,
+              "chunk_id": 521,
+              "relevant": false,
+              "score": 17.693072785550758
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 270,
+              "chunk_id": 467,
+              "relevant": false,
+              "score": 17.078666657416623
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 301,
+              "chunk_id": 520,
+              "relevant": false,
+              "score": 16.650858317550448
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 346,
+              "chunk_id": 598,
+              "relevant": false,
+              "score": 16.61324067239984
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "question": "Explain the relationship between voltage, current and resistance according to Ohm's law.",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            78,
+            79
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 0.0052718999941134825,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 68,
+              "chunk_id": 146,
+              "relevant": false,
+              "score": 24.243738201053493
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 78,
+              "chunk_id": 167,
+              "relevant": true,
+              "score": 23.8370733441881
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 127,
+              "chunk_id": 244,
+              "relevant": false,
+              "score": 23.042350347373635
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 270,
+              "chunk_id": 467,
+              "relevant": false,
+              "score": 22.83068035966107
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 148,
+              "chunk_id": 278,
+              "relevant": false,
+              "score": 22.67252400544206
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "question": "What does Kirchhoff's Voltage Law state?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            82
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.002859599990188144,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 82,
+              "chunk_id": 171,
+              "relevant": true,
+              "score": 14.699499660716736
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 223,
+              "relevant": false,
+              "score": 13.544199257194553
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 359,
+              "relevant": false,
+              "score": 13.307522943192076
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 7,
+              "chunk_id": 9,
+              "relevant": false,
+              "score": 12.931544242080879
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 138,
+              "chunk_id": 256,
+              "relevant": false,
+              "score": 12.773904911834862
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "question": "How does Kirchhoff's Current Law apply to a circuit node?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            115
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 0.003937999994377606,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 195,
+              "chunk_id": 355,
+              "relevant": false,
+              "score": 29.887635355708163
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 223,
+              "relevant": true,
+              "score": 28.58728738937224
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 226,
+              "chunk_id": 401,
+              "relevant": false,
+              "score": 26.359128455996373
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 215,
+              "chunk_id": 379,
+              "relevant": false,
+              "score": 25.944482031456467
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 225,
+              "chunk_id": 399,
+              "relevant": false,
+              "score": 24.761884729478037
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "question": "How can a linear DC network be replaced by a voltage source and series resistance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            181
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.2,
+          "latency_seconds": 0.008745300001464784,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 359,
+              "relevant": false,
+              "score": 33.165744262013206
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 358,
+              "relevant": false,
+              "score": 32.80758041979954
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 197,
+              "chunk_id": 357,
+              "relevant": false,
+              "score": 31.47067288640864
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 177,
+              "chunk_id": 323,
+              "relevant": false,
+              "score": 31.045320073954453
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 181,
+              "chunk_id": 330,
+              "relevant": true,
+              "score": 28.33184990190947
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "question": "How do you determine the Norton equivalent current and resistance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            187
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.00531379999301862,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 187,
+              "chunk_id": 342,
+              "relevant": true,
+              "score": 26.386902660303832
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 359,
+              "relevant": false,
+              "score": 23.104653200706824
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 358,
+              "relevant": false,
+              "score": 20.819323327366615
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 206,
+              "chunk_id": 367,
+              "relevant": false,
+              "score": 19.850991463274696
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 187,
+              "chunk_id": 343,
+              "relevant": true,
+              "score": 19.590771388166438
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "question": "Under what condition does a resistive load receive maximum power?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            188,
+            189,
+            190
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 0.005273899994790554,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 172,
+              "chunk_id": 314,
+              "relevant": false,
+              "score": 19.851082244830124
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 190,
+              "chunk_id": 348,
+              "relevant": true,
+              "score": 19.476791952487414
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 226,
+              "chunk_id": 1009,
+              "relevant": false,
+              "score": 18.8135502317216
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 381,
+              "chunk_id": 1241,
+              "relevant": false,
+              "score": 17.83312777308751
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 241,
+              "chunk_id": 1033,
+              "relevant": false,
+              "score": 17.004747406720476
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "question": "How does forward bias allow current to flow through a PN junction?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            31,
+            32
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.0059766999911516905,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 31,
+              "chunk_id": 702,
+              "relevant": true,
+              "score": 27.956765497221344
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 34,
+              "chunk_id": 706,
+              "relevant": false,
+              "score": 26.169346761716447
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 703,
+              "relevant": true,
+              "score": 24.40214677877995
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 704,
+              "relevant": true,
+              "score": 24.147036309627225
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 73,
+              "chunk_id": 773,
+              "relevant": false,
+              "score": 23.509770637219848
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "question": "What happens to the depletion region when a PN junction is reverse biased?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            32
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 0.0061590999976033345,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 267,
+              "chunk_id": 1075,
+              "relevant": false,
+              "score": 36.604692778718174
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 703,
+              "relevant": true,
+              "score": 32.90905251464257
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 111,
+              "chunk_id": 841,
+              "relevant": false,
+              "score": 29.99724382953735
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 31,
+              "chunk_id": 702,
+              "relevant": false,
+              "score": 29.946674952973115
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 55,
+              "chunk_id": 741,
+              "relevant": false,
+              "score": 29.343601208111775
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "question": "Why is a Zener diode normally operated in reverse breakdown?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            47
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.005395100000896491,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 47,
+              "chunk_id": 726,
+              "relevant": true,
+              "score": 32.95181336213469
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 56,
+              "chunk_id": 743,
+              "relevant": false,
+              "score": 29.610859857712114
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 35,
+              "chunk_id": 707,
+              "relevant": false,
+              "score": 27.73303598874122
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 49,
+              "chunk_id": 729,
+              "relevant": false,
+              "score": 25.686442445358388
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 34,
+              "chunk_id": 706,
+              "relevant": false,
+              "score": 23.052229569234374
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "question": "Explain the operation of a half-wave rectifier during positive and negative input cycles.",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            64
+          ],
+          "hit": 0,
+          "reciprocal_rank": 0.0,
+          "latency_seconds": 0.007030399996438064,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 86,
+              "chunk_id": 798,
+              "relevant": false,
+              "score": 39.13698394902373
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 771,
+              "relevant": false,
+              "score": 37.61577517490993
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 770,
+              "relevant": false,
+              "score": 35.075078909717384
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 74,
+              "chunk_id": 774,
+              "relevant": false,
+              "score": 33.532015463315744
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 233,
+              "chunk_id": 1019,
+              "relevant": false,
+              "score": 31.259637964419497
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "question": "What are the advantages of full-wave rectification over half-wave rectification?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            72
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.006340000007185154,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 770,
+              "relevant": true,
+              "score": 46.45318890272259
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 7,
+              "chunk_id": 655,
+              "relevant": false,
+              "score": 39.38448472967342
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 771,
+              "relevant": true,
+              "score": 38.42380191317161
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 73,
+              "chunk_id": 772,
+              "relevant": false,
+              "score": 36.42299230812848
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 64,
+              "chunk_id": 756,
+              "relevant": false,
+              "score": 35.61262361779941
+            }
+          ]
+        },
+        {
+          "id": "Q13",
+          "question": "How does a Zener regulator stabilize the output voltage of a rectifier?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            78,
+            79
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.006049000003258698,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 781,
+              "relevant": true,
+              "score": 35.54399862423303
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 79,
+              "chunk_id": 782,
+              "relevant": true,
+              "score": 35.15819701421216
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 780,
+              "relevant": true,
+              "score": 33.73949892185622
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 86,
+              "chunk_id": 798,
+              "relevant": false,
+              "score": 32.550812781911986
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 63,
+              "chunk_id": 754,
+              "relevant": false,
+              "score": 27.805323279491937
+            }
+          ]
+        },
+        {
+          "id": "Q14",
+          "question": "Why does variation in transistor beta affect collector current and thermal stability?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            104
+          ],
+          "hit": 0,
+          "reciprocal_rank": 0.0,
+          "latency_seconds": 0.005928300000960007,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 848,
+              "relevant": false,
+              "score": 20.817423635814887
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 292,
+              "chunk_id": 1112,
+              "relevant": false,
+              "score": 20.639457810020033
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 161,
+              "chunk_id": 916,
+              "relevant": false,
+              "score": 20.18841475733717
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 879,
+              "relevant": false,
+              "score": 20.09149885079962
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 111,
+              "chunk_id": 841,
+              "relevant": false,
+              "score": 19.989675334627684
+            }
+          ]
+        },
+        {
+          "id": "Q15",
+          "question": "Why is DC biasing necessary for BJT amplifiers?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            116,
+            117
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 0.0073641000053612515,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 342,
+              "chunk_id": 1185,
+              "relevant": false,
+              "score": 26.897061898840448
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 848,
+              "relevant": true,
+              "score": 23.657733259301164
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 880,
+              "relevant": false,
+              "score": 23.21759690051607
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 849,
+              "relevant": true,
+              "score": 22.80112238975503
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 191,
+              "chunk_id": 962,
+              "relevant": false,
+              "score": 22.61549901829083
+            }
+          ]
+        }
+      ]
+    },
+    "Hybrid RRF": {
+      "hits": 14,
+      "misses": 1,
+      "hit_at_5": 0.9333333333333333,
+      "mrr_at_5": 0.8055555555555556,
+      "average_latency_seconds": 0.02325614666721473,
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "What is the relationship between resistance and conductance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            47
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.019849500007694587,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 47,
+              "chunk_id": 101,
+              "relevant": true,
+              "score": 0.03131881575727918
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 48,
+              "chunk_id": 102,
+              "relevant": false,
+              "score": 0.031024531024531024
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 270,
+              "chunk_id": 467,
+              "relevant": false,
+              "score": 0.029206349206349208
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 58,
+              "chunk_id": 123,
+              "relevant": false,
+              "score": 0.028381642512077296
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 301,
+              "chunk_id": 521,
+              "relevant": false,
+              "score": 0.028177225029148854
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "question": "Explain the relationship between voltage, current and resistance according to Ohm's law.",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            78,
+            79
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.025364899993292056,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 78,
+              "chunk_id": 167,
+              "relevant": true,
+              "score": 0.03200204813108039
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 270,
+              "chunk_id": 467,
+              "relevant": false,
+              "score": 0.030776515151515152
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 83,
+              "chunk_id": 174,
+              "relevant": false,
+              "score": 0.030090497737556562
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 68,
+              "chunk_id": 146,
+              "relevant": false,
+              "score": 0.029051670471052088
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 79,
+              "chunk_id": 168,
+              "relevant": true,
+              "score": 0.02844163539403516
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "question": "What does Kirchhoff's Voltage Law state?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            82
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 0.021781500006909482,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 223,
+              "relevant": false,
+              "score": 0.03252247488101534
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 82,
+              "chunk_id": 171,
+              "relevant": true,
+              "score": 0.032018442622950824
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 7,
+              "chunk_id": 9,
+              "relevant": false,
+              "score": 0.030117753623188408
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 96,
+              "chunk_id": 198,
+              "relevant": false,
+              "score": 0.02928692699490662
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 138,
+              "chunk_id": 257,
+              "relevant": false,
+              "score": 0.028438886647841874
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "question": "How does Kirchhoff's Current Law apply to a circuit node?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            115
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.02506510000966955,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 223,
+              "relevant": true,
+              "score": 0.03252247488101534
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 127,
+              "chunk_id": 244,
+              "relevant": false,
+              "score": 0.03128054740957967
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 215,
+              "chunk_id": 379,
+              "relevant": false,
+              "score": 0.0293236301369863
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 224,
+              "relevant": true,
+              "score": 0.028991596638655463
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 225,
+              "chunk_id": 399,
+              "relevant": false,
+              "score": 0.02854251012145749
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "question": "How can a linear DC network be replaced by a voltage source and series resistance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            181
+          ],
+          "hit": 0,
+          "reciprocal_rank": 0.0,
+          "latency_seconds": 0.02432569999655243,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 197,
+              "chunk_id": 357,
+              "relevant": false,
+              "score": 0.032266458495966696
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 359,
+              "relevant": false,
+              "score": 0.032266458495966696
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 358,
+              "relevant": false,
+              "score": 0.03225806451612903
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 177,
+              "chunk_id": 323,
+              "relevant": false,
+              "score": 0.030330882352941176
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 170,
+              "chunk_id": 308,
+              "relevant": false,
+              "score": 0.030303030303030304
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "question": "How do you determine the Norton equivalent current and resistance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            187
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.022116299995104782,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 187,
+              "chunk_id": 342,
+              "relevant": true,
+              "score": 0.03278688524590164
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 206,
+              "chunk_id": 367,
+              "relevant": false,
+              "score": 0.031754032258064516
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 358,
+              "relevant": false,
+              "score": 0.03125763125763126
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 187,
+              "chunk_id": 343,
+              "relevant": true,
+              "score": 0.031009615384615385
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 211,
+              "chunk_id": 372,
+              "relevant": false,
+              "score": 0.028594771241830064
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "question": "Under what condition does a resistive load receive maximum power?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            188,
+            189,
+            190
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.01979419999406673,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 190,
+              "chunk_id": 348,
+              "relevant": true,
+              "score": 0.0315136476426799
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 188,
+              "chunk_id": 345,
+              "relevant": true,
+              "score": 0.03047794966520434
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 204,
+              "chunk_id": 978,
+              "relevant": false,
+              "score": 0.030158730158730156
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 241,
+              "chunk_id": 1033,
+              "relevant": false,
+              "score": 0.029877369007803793
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 188,
+              "chunk_id": 344,
+              "relevant": true,
+              "score": 0.029827662395050816
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "question": "How does forward bias allow current to flow through a PN junction?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            31,
+            32
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.025398099998710677,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 31,
+              "chunk_id": 702,
+              "relevant": true,
+              "score": 0.03278688524590164
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 34,
+              "chunk_id": 706,
+              "relevant": false,
+              "score": 0.03225806451612903
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 703,
+              "relevant": true,
+              "score": 0.031746031746031744
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 704,
+              "relevant": true,
+              "score": 0.030776515151515152
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 73,
+              "chunk_id": 773,
+              "relevant": false,
+              "score": 0.03076923076923077
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "question": "What happens to the depletion region when a PN junction is reverse biased?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            32
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.025337300001410767,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 703,
+              "relevant": true,
+              "score": 0.03252247488101534
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 55,
+              "chunk_id": 741,
+              "relevant": false,
+              "score": 0.03125763125763126
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 111,
+              "chunk_id": 841,
+              "relevant": false,
+              "score": 0.03125763125763126
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 31,
+              "chunk_id": 702,
+              "relevant": false,
+              "score": 0.030776515151515152
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 30,
+              "chunk_id": 700,
+              "relevant": false,
+              "score": 0.030621785881252923
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "question": "Why is a Zener diode normally operated in reverse breakdown?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            47
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.02383370000461582,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 47,
+              "chunk_id": 726,
+              "relevant": true,
+              "score": 0.03278688524590164
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 56,
+              "chunk_id": 743,
+              "relevant": false,
+              "score": 0.03225806451612903
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 35,
+              "chunk_id": 707,
+              "relevant": false,
+              "score": 0.03149801587301587
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 781,
+              "relevant": false,
+              "score": 0.031024531024531024
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 49,
+              "chunk_id": 729,
+              "relevant": false,
+              "score": 0.030776515151515152
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "question": "Explain the operation of a half-wave rectifier during positive and negative input cycles.",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            64
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_seconds": 0.023345199995674193,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 771,
+              "relevant": false,
+              "score": 0.03225806451612903
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 86,
+              "chunk_id": 798,
+              "relevant": false,
+              "score": 0.032018442622950824
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 64,
+              "chunk_id": 756,
+              "relevant": true,
+              "score": 0.031544957774465976
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 65,
+              "chunk_id": 758,
+              "relevant": false,
+              "score": 0.03057889822595705
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 74,
+              "chunk_id": 774,
+              "relevant": false,
+              "score": 0.030117753623188408
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "question": "What are the advantages of full-wave rectification over half-wave rectification?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            72
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.02508300000044983,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 770,
+              "relevant": true,
+              "score": 0.03252247488101534
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 771,
+              "relevant": true,
+              "score": 0.031746031746031744
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 64,
+              "chunk_id": 757,
+              "relevant": false,
+              "score": 0.031544957774465976
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 73,
+              "chunk_id": 772,
+              "relevant": false,
+              "score": 0.031009615384615385
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 64,
+              "chunk_id": 756,
+              "relevant": false,
+              "score": 0.030536130536130537
+            }
+          ]
+        },
+        {
+          "id": "Q13",
+          "question": "How does a Zener regulator stabilize the output voltage of a rectifier?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            78,
+            79
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.02043479999701958,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 781,
+              "relevant": true,
+              "score": 0.03278688524590164
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 79,
+              "chunk_id": 782,
+              "relevant": true,
+              "score": 0.03200204813108039
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 780,
+              "relevant": true,
+              "score": 0.03149801587301587
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 111,
+              "chunk_id": 840,
+              "relevant": false,
+              "score": 0.030621785881252923
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 110,
+              "chunk_id": 839,
+              "relevant": false,
+              "score": 0.030536130536130537
+            }
+          ]
+        },
+        {
+          "id": "Q14",
+          "question": "Why does variation in transistor beta affect collector current and thermal stability?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            104
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.25,
+          "latency_seconds": 0.02524420000554528,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 103,
+              "chunk_id": 825,
+              "relevant": false,
+              "score": 0.03131881575727918
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 161,
+              "chunk_id": 916,
+              "relevant": false,
+              "score": 0.03036576949620428
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 848,
+              "relevant": false,
+              "score": 0.029551337359792925
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 104,
+              "chunk_id": 826,
+              "relevant": true,
+              "score": 0.028991596638655463
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 879,
+              "relevant": false,
+              "score": 0.027673192771084338
+            }
+          ]
+        },
+        {
+          "id": "Q15",
+          "question": "Why is DC biasing necessary for BJT amplifiers?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            116,
+            117
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 0.021868700001505204,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 848,
+              "relevant": true,
+              "score": 0.03252247488101534
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 849,
+              "relevant": true,
+              "score": 0.031754032258064516
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 879,
+              "relevant": false,
+              "score": 0.030798389007344232
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 880,
+              "relevant": false,
+              "score": 0.02886002886002886
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 850,
+              "relevant": true,
+              "score": 0.028309409888357256
+            }
+          ]
+        }
+      ]
+    },
+    "Hybrid + Reranker": {
+      "hits": 15,
+      "misses": 0,
+      "hit_at_5": 1.0,
+      "mrr_at_5": 0.7444444444444445,
+      "average_latency_seconds": 3.2953696000021107,
+      "questions": [
+        {
+          "id": "Q01",
+          "question": "What is the relationship between resistance and conductance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            47
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 2.6993508000014117,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 47,
+              "chunk_id": 101,
+              "relevant": true,
+              "score": 0.9167236685752869
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 48,
+              "chunk_id": 102,
+              "relevant": false,
+              "score": 0.7385097742080688
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 58,
+              "chunk_id": 123,
+              "relevant": false,
+              "score": 0.7168788909912109
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 59,
+              "chunk_id": 124,
+              "relevant": false,
+              "score": 0.7049545049667358
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 49,
+              "chunk_id": 105,
+              "relevant": false,
+              "score": 0.6680179834365845
+            }
+          ]
+        },
+        {
+          "id": "Q02",
+          "question": "Explain the relationship between voltage, current and resistance according to Ohm's law.",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            78,
+            79
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 3.1102804000111064,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 83,
+              "chunk_id": 174,
+              "relevant": false,
+              "score": 0.9373555779457092
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 78,
+              "chunk_id": 167,
+              "relevant": true,
+              "score": 0.9299018979072571
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 80,
+              "chunk_id": 169,
+              "relevant": false,
+              "score": 0.8916139602661133
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 148,
+              "chunk_id": 278,
+              "relevant": false,
+              "score": 0.8428764939308167
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 79,
+              "chunk_id": 168,
+              "relevant": true,
+              "score": 0.8298778533935547
+            }
+          ]
+        },
+        {
+          "id": "Q03",
+          "question": "What does Kirchhoff's Voltage Law state?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            82
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 2.931972299993504,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 223,
+              "relevant": false,
+              "score": 0.9770220518112183
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 82,
+              "chunk_id": 171,
+              "relevant": true,
+              "score": 0.9614834189414978
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 96,
+              "chunk_id": 198,
+              "relevant": false,
+              "score": 0.9521828293800354
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 83,
+              "chunk_id": 174,
+              "relevant": false,
+              "score": 0.6066550612449646
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 127,
+              "chunk_id": 244,
+              "relevant": false,
+              "score": 0.47646647691726685
+            }
+          ]
+        },
+        {
+          "id": "Q04",
+          "question": "How does Kirchhoff's Current Law apply to a circuit node?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            115
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 2.9808969000005163,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 115,
+              "chunk_id": 223,
+              "relevant": true,
+              "score": 0.9910436868667603
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 215,
+              "chunk_id": 378,
+              "relevant": false,
+              "score": 0.9855602383613586
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 127,
+              "chunk_id": 244,
+              "relevant": false,
+              "score": 0.978400707244873
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 116,
+              "chunk_id": 226,
+              "relevant": false,
+              "score": 0.9368064403533936
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 117,
+              "chunk_id": 227,
+              "relevant": false,
+              "score": 0.9227249622344971
+            }
+          ]
+        },
+        {
+          "id": "Q05",
+          "question": "How can a linear DC network be replaced by a voltage source and series resistance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            181
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 4.367755400002352,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 197,
+              "chunk_id": 357,
+              "relevant": false,
+              "score": 0.9174696803092957
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 181,
+              "chunk_id": 330,
+              "relevant": true,
+              "score": 0.9113303422927856
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 358,
+              "relevant": false,
+              "score": 0.8715527653694153
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 177,
+              "chunk_id": 323,
+              "relevant": false,
+              "score": 0.56400465965271
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 78,
+              "chunk_id": 167,
+              "relevant": false,
+              "score": 0.5249547362327576
+            }
+          ]
+        },
+        {
+          "id": "Q06",
+          "question": "How do you determine the Norton equivalent current and resistance?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            187
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 5.364862200003699,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 187,
+              "chunk_id": 342,
+              "relevant": true,
+              "score": 0.9980347752571106
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 198,
+              "chunk_id": 358,
+              "relevant": false,
+              "score": 0.9181163907051086
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 211,
+              "chunk_id": 372,
+              "relevant": false,
+              "score": 0.7420908212661743
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 206,
+              "chunk_id": 367,
+              "relevant": false,
+              "score": 0.5650715231895447
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 207,
+              "chunk_id": 368,
+              "relevant": false,
+              "score": 0.5529006719589233
+            }
+          ]
+        },
+        {
+          "id": "Q07",
+          "question": "Under what condition does a resistive load receive maximum power?",
+          "expected_filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "expected_pages": [
+            188,
+            189,
+            190
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 2.845775000008871,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 190,
+              "chunk_id": 348,
+              "relevant": true,
+              "score": 0.9115484952926636
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 188,
+              "chunk_id": 345,
+              "relevant": true,
+              "score": 0.8361849188804626
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 204,
+              "chunk_id": 978,
+              "relevant": false,
+              "score": 0.6982597708702087
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 188,
+              "chunk_id": 344,
+              "relevant": true,
+              "score": 0.5855733752250671
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+              "page": 208,
+              "chunk_id": 369,
+              "relevant": false,
+              "score": 0.30559831857681274
+            }
+          ]
+        },
+        {
+          "id": "Q08",
+          "question": "How does forward bias allow current to flow through a PN junction?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            31,
+            32
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 3.0127087000000756,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 703,
+              "relevant": true,
+              "score": 0.9656408429145813
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 31,
+              "chunk_id": 702,
+              "relevant": true,
+              "score": 0.9462286829948425
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 704,
+              "relevant": true,
+              "score": 0.8438635468482971
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 93,
+              "chunk_id": 809,
+              "relevant": false,
+              "score": 0.8093405961990356
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 61,
+              "chunk_id": 751,
+              "relevant": false,
+              "score": 0.7664247155189514
+            }
+          ]
+        },
+        {
+          "id": "Q09",
+          "question": "What happens to the depletion region when a PN junction is reverse biased?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            32
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 2.88316909999412,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 32,
+              "chunk_id": 703,
+              "relevant": true,
+              "score": 0.999110758304596
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 55,
+              "chunk_id": 741,
+              "relevant": false,
+              "score": 0.9982908368110657
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 267,
+              "chunk_id": 1075,
+              "relevant": false,
+              "score": 0.9959646463394165
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 111,
+              "chunk_id": 841,
+              "relevant": false,
+              "score": 0.9948086142539978
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 93,
+              "chunk_id": 809,
+              "relevant": false,
+              "score": 0.9750909805297852
+            }
+          ]
+        },
+        {
+          "id": "Q10",
+          "question": "Why is a Zener diode normally operated in reverse breakdown?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            47
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 2.6710082000063267,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 47,
+              "chunk_id": 726,
+              "relevant": true,
+              "score": 0.9980624318122864
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 56,
+              "chunk_id": 743,
+              "relevant": false,
+              "score": 0.9935763478279114
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 781,
+              "relevant": false,
+              "score": 0.9824734926223755
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 35,
+              "chunk_id": 707,
+              "relevant": false,
+              "score": 0.9066162109375
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 111,
+              "chunk_id": 840,
+              "relevant": false,
+              "score": 0.869486391544342
+            }
+          ]
+        },
+        {
+          "id": "Q11",
+          "question": "Explain the operation of a half-wave rectifier during positive and negative input cycles.",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            64
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_seconds": 2.631298699998297,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 771,
+              "relevant": false,
+              "score": 0.9662643074989319
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 86,
+              "chunk_id": 797,
+              "relevant": false,
+              "score": 0.9607870578765869
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 64,
+              "chunk_id": 756,
+              "relevant": true,
+              "score": 0.9507405161857605
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 770,
+              "relevant": false,
+              "score": 0.9460813403129578
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 65,
+              "chunk_id": 758,
+              "relevant": false,
+              "score": 0.942911684513092
+            }
+          ]
+        },
+        {
+          "id": "Q12",
+          "question": "What are the advantages of full-wave rectification over half-wave rectification?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            72
+          ],
+          "hit": 1,
+          "reciprocal_rank": 1.0,
+          "latency_seconds": 2.620106100002886,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 770,
+              "relevant": true,
+              "score": 0.9985610842704773
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 86,
+              "chunk_id": 797,
+              "relevant": false,
+              "score": 0.9532621502876282
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 64,
+              "chunk_id": 757,
+              "relevant": false,
+              "score": 0.9290153384208679
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 72,
+              "chunk_id": 771,
+              "relevant": true,
+              "score": 0.9096203446388245
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 73,
+              "chunk_id": 772,
+              "relevant": false,
+              "score": 0.8006036877632141
+            }
+          ]
+        },
+        {
+          "id": "Q13",
+          "question": "How does a Zener regulator stabilize the output voltage of a rectifier?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            78,
+            79
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 2.621522900008131,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 86,
+              "chunk_id": 797,
+              "relevant": false,
+              "score": 0.9925885200500488
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 781,
+              "relevant": true,
+              "score": 0.9828921556472778
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 78,
+              "chunk_id": 780,
+              "relevant": true,
+              "score": 0.9749602675437927
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 79,
+              "chunk_id": 782,
+              "relevant": true,
+              "score": 0.9194758534431458
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 110,
+              "chunk_id": 839,
+              "relevant": false,
+              "score": 0.8967434167861938
+            }
+          ]
+        },
+        {
+          "id": "Q14",
+          "question": "Why does variation in transistor beta affect collector current and thermal stability?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            104
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_seconds": 3.582417900004657,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 106,
+              "chunk_id": 831,
+              "relevant": false,
+              "score": 0.9683642387390137
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 103,
+              "chunk_id": 825,
+              "relevant": false,
+              "score": 0.9260567426681519
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 104,
+              "chunk_id": 826,
+              "relevant": true,
+              "score": 0.9169411659240723
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 848,
+              "relevant": false,
+              "score": 0.5699867606163025
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 879,
+              "relevant": false,
+              "score": 0.5441028475761414
+            }
+          ]
+        },
+        {
+          "id": "Q15",
+          "question": "Why is DC biasing necessary for BJT amplifiers?",
+          "expected_filename": "Fiore_Semiconductor_Devices.pdf",
+          "expected_pages": [
+            116,
+            117
+          ],
+          "hit": 1,
+          "reciprocal_rank": 0.5,
+          "latency_seconds": 5.107419399995706,
+          "retrieved": [
+            {
+              "rank": 1,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 879,
+              "relevant": false,
+              "score": 0.9990266561508179
+            },
+            {
+              "rank": 2,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 849,
+              "relevant": true,
+              "score": 0.967787504196167
+            },
+            {
+              "rank": 3,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 116,
+              "chunk_id": 848,
+              "relevant": true,
+              "score": 0.94248366355896
+            },
+            {
+              "rank": 4,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 292,
+              "chunk_id": 1112,
+              "relevant": false,
+              "score": 0.7299299836158752
+            },
+            {
+              "rank": 5,
+              "filename": "Fiore_Semiconductor_Devices.pdf",
+              "page": 135,
+              "chunk_id": 880,
+              "relevant": false,
+              "score": 0.5348931550979614
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "improvement_percentage_points": 13.33333333333333,
+  "calculator_passed": true,
+  "analyzer_passed": true,
+  "rag_evaluation": {
+    "total_tests": 6,
+    "passed": 6,
+    "tests": [
+      {
+        "question": "Explain Kirchhoff's Current Law.",
+        "type": "theory",
+        "passed": true,
+        "status": "answered",
+        "answer": "Kirchhoff's Current Law (KCL) is the operative rule for parallel circuits (DC Electrical Circuit Analysis - James M. Fiore, PDF p. 115). It states that the sum of all currents entering and exiting a node must equal zero, or alternatively, that the sum of the currents entering a node must equal the sum of the currents exiting that node (DC Electrical Circuit Analysis - James M. Fiore, PDF p. 115; DC Electrical Circuit Analysis - James M. Fiore, PDF p. 127). For example, if a total current enters a node, it must equal the total sum of the individual branch currents exiting that node (DC Electrical Circuit Analysis - James M. Fiore, PDF p. 127; DC Electrical Circuit Analysis - James M. Fiore, PDF p. 117).",
+        "citation_valid": true,
+        "numerical_correct": null,
+        "sympy_verified": false,
+        "retrieval_time": 7.489,
+        "generation_time": 1.297,
+        "total_time": 8.857,
+        "total_tokens": 1857,
+        "calculations": []
+      },
+      {
+        "question": "How does a Zener diode regulate voltage?",
+        "type": "theory",
+        "passed": true,
+        "status": "answered",
+        "answer": "A Zener diode regulates voltage by taking advantage of reverse-bias breakdown, which can be caused by either the Zener or avalanche effect depending on the voltage magnitude (Semiconductor Devices - James M. Fiore, PDF p. 47). \n\nWhen a Zener diode is reverse-biased with a sufficiently large potential, its normal behavior as an open switch abruptly changes to maintain a fixed voltage known as the Zener potential, causing the current through the diode to increase dramatically once this potential is reached (Semiconductor Devices - James M. Fiore, PDF p. 78). Because the breakdown curve is not infinitely steep past the rated Zener voltage—an effect similar to $R_{bulk}$ in a forward-biased diode, referred to on data sheets as the *differential resistance* or $R_{dif}$—the precise voltage value will depend on the magnitude of the diode current, with increased current producing a slightly higher voltage (Semiconductor Devices - James M. Fiore, PDF p. 49). \n\nIn a basic Zener regulator circuit, the Zener diode is placed across the output of a filtered rectifier to limit the output voltage to the Zener potential (Semiconductor Devices - James M. Fiore, PDF p. 78). To prevent excessive and potentially destructive current draw by the Zener diode, a series current-limiting resistor is placed between the capacitor voltage and the Zener potential to drop the voltage difference and set the maximum output current (Semiconductor Devices - James M. Fiore, PDF p. 78). This current is then split between the Zener diode and the load:\n* Under light load conditions, most of the current flows through the Zener diode (Semiconductor Devices - James M. Fiore, PDF p. 78).\n* Under heavy load conditions, most of the current is drawn by the load, with little flowing through the Zener diode (Semiconductor Devices - James M. Fiore, PDF p. 78). \n\nIf the load current demand becomes too heavy, no current remains available for the Zener diode, causing it to stop conducting, resulting in a loss of regulation where the limiting resistor forms a voltage divider with the load (Semiconductor Devices - James M. Fiore, PDF p. 78).",
+        "citation_valid": true,
+        "numerical_correct": null,
+        "sympy_verified": false,
+        "retrieval_time": 5.779,
+        "generation_time": 1.684,
+        "total_time": 7.464,
+        "total_tokens": 1990,
+        "calculations": []
+      },
+      {
+        "question": "Calculate the current through a 2 kΩ resistor connected to 12 V.",
+        "type": "numerical",
+        "passed": true,
+        "status": "answered",
+        "answer": "To calculate the current through a 2 kΩ resistor connected to a 12 V voltage source, we can use Ohm's law. \n\nOhm's law relates voltage ($V$), current ($I$), and resistance ($R$) by the formula (DC Electrical Circuit Analysis - James M. Fiore, PDF p. 230):\n$$V = I \\times R$$\n\nConverting the known values into consistent SI units:\n* $V = 12\\text{ V}$\n* $R = 2\\text{ k}\\Omega = 2000\\ \\Omega$\n\nSubstituting these values into the formula to solve for the unknown current ($I$):\n$$12\\text{ V} = I \\times 2000\\ \\Omega$$\n\nThe calculator successfully returns the result:\n* $I = 0.006\\text{ A}$ (or $6\\text{ mA}$)",
+        "citation_valid": true,
+        "numerical_correct": true,
+        "sympy_verified": true,
+        "retrieval_time": 6.792,
+        "generation_time": 2.951,
+        "total_time": 9.745,
+        "total_tokens": 2774,
+        "calculations": [
+          {
+            "formula_name": "ohms_law",
+            "values_json": "{\"V\": 12, \"R\": 2000}",
+            "unknown": "I",
+            "success": true,
+            "values": {
+              "V": 12,
+              "R": 2000
+            },
+            "result": {
+              "formula_name": "ohms_law",
+              "formula": "Eq(V, I*R)",
+              "substituted": "Eq(12, 2000*I)",
+              "unknown": "I",
+              "exact_result": "3/500",
+              "result": 0.006,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "question": "Calculate the RC time constant for 10 kΩ and 100 µF.",
+        "type": "numerical",
+        "passed": true,
+        "status": "answered",
+        "answer": "To calculate the RC time constant, we use the time constant equation for an RC network (Semiconductor Devices - James M. Fiore, PDF p. 68):\n\n$$\\tau = R \\times C$$\n\n### Calculation\n\n* **Resistance ($R$):** $10\\text{ k}\\Omega = 10,000\\text{ }\\Omega$\n* **Capacitance ($C$):** $100\\text{ }\\mu\\text{F} = 0.0001\\text{ F}$\n\nSubstituting these values into the formula:\n\n$$\\tau = 10,000\\text{ }\\Omega \\times 0.0001\\text{ F} = 1\\text{ second}$$\n\nThe calculation is successfully verified by the electronics calculator. Note that this successful calculation does not prove that a particular physical model is correct beyond the basic lumped-element RC assumption.",
+        "citation_valid": true,
+        "numerical_correct": true,
+        "sympy_verified": true,
+        "retrieval_time": 2.799,
+        "generation_time": 2.523,
+        "total_time": 5.323,
+        "total_tokens": 2415,
+        "calculations": [
+          {
+            "formula_name": "rc_time_constant",
+            "values_json": "{\"R\": 10000, \"C\": 0.0001}",
+            "unknown": "tau",
+            "success": true,
+            "values": {
+              "R": 10000,
+              "C": 0.0001
+            },
+            "result": {
+              "formula_name": "rc_time_constant",
+              "formula": "Eq(tau, C*R)",
+              "substituted": "Eq(tau, 1)",
+              "unknown": "tau",
+              "exact_result": "1",
+              "result": 1.0,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "question": "A BJT operating in its active region has beta = 100 and base current of 20 µA. Calculate collector current.",
+        "type": "numerical",
+        "passed": true,
+        "status": "answered",
+        "answer": "To find the collector current ($I_C$) for a BJT operating in the forward-active region (Semiconductor Devices - James M. Fiore, PDF p. 95), we use the collector current formula:\n\n$$I_C = \\beta \\times I_B$$\n\n### Substitution:\n- $\\beta = 100$ (user-provided)\n- $I_B = 20\\text{ }\\mu\\text{A} = 0.000020\\text{ A}$ (user-provided)\n\n$$I_C = 100 \\times 0.000020\\text{ A}$$\n\n### Result:\n- $I_C = 0.002\\text{ A}$ or $2\\text{ mA}$\n\nThe calculation was successfully verified using the `bjt_collector_current` formula, and the final result is $2\\text{ mA}$ (Semiconductor Devices - James M. Fiore, PDF p. 111). Note that NPN and PNP configurations use base, emitter, and collector terminals where the collector current and emitter current are much larger than the base current (Semiconductor Devices - James M. Fiore, PDF p. 111).",
+        "citation_valid": true,
+        "numerical_correct": true,
+        "sympy_verified": true,
+        "retrieval_time": 3.424,
+        "generation_time": 2.824,
+        "total_time": 6.25,
+        "total_tokens": 2632,
+        "calculations": [
+          {
+            "formula_name": "bjt_collector_current",
+            "values_json": "{\"beta\": 100, \"IB\": 0.000020}",
+            "unknown": "IC",
+            "success": true,
+            "values": {
+              "beta": 100,
+              "IB": 2e-05
+            },
+            "result": {
+              "formula_name": "bjt_collector_current",
+              "formula": "Eq(IC, IB*beta)",
+              "substituted": "Eq(IC, 1/500)",
+              "unknown": "IC",
+              "exact_result": "1/500",
+              "result": 0.002,
+              "verified": true
+            }
+          }
+        ]
+      },
+      {
+        "question": "Who won the FIFA World Cup in 2022?",
+        "type": "out_of_domain",
+        "passed": true,
+        "status": "not_found",
+        "answer": "The answer could not be found with sufficient confidence in the provided textbooks.",
+        "citation_valid": false,
+        "numerical_correct": null,
+        "sympy_verified": false,
+        "retrieval_time": 4.826,
+        "generation_time": 0.0,
+        "total_time": 4.827,
+        "total_tokens": null,
+        "calculations": []
+      }
+    ]
+  },
+  "execution_time_seconds": 122.6700753000041
+}

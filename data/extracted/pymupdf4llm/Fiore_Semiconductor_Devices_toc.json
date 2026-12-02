@@ -1,0 +1,3197 @@
+[
+    [
+        1,
+        "YouTube Channel: Electronics with Professor Fiore",
+        4
+    ],
+    [
+        1,
+        "Preface",
+        5
+    ],
+    [
+        1,
+        "Acknowledgements",
+        5
+    ],
+    [
+        1,
+        "Table of Contents",
+        7
+    ],
+    [
+        2,
+        "Chapter 1: Semiconductor Fundamentals 14",
+        7
+    ],
+    [
+        3,
+        "1.0 Chapter Objectives . . . . . . . 14",
+        7
+    ],
+    [
+        3,
+        "1.1 Introduction . . . . . . . 14",
+        7
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 27",
+        7
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 27",
+        7
+    ],
+    [
+        2,
+        "Chapter 2: PN Junctions and Diodes 29",
+        7
+    ],
+    [
+        3,
+        "2.0 Chapter Objectives . . . . . . . 29",
+        7
+    ],
+    [
+        3,
+        "2.1 Introduction . . . . . . . 29",
+        7
+    ],
+    [
+        3,
+        "2.2 The PN Junction . . . . . . . 30",
+        7
+    ],
+    [
+        3,
+        "2.3 Diode Data Sheet Interpretation . . . . . 35",
+        7
+    ],
+    [
+        3,
+        "2.4 Diode Circuit Models . . . . . . 39",
+        7
+    ],
+    [
+        3,
+        "2.5 Other Types of Diodes . . . . . . 47",
+        7
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 55",
+        7
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 55",
+        7
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 55",
+        7
+    ],
+    [
+        2,
+        "Chapter 3: Diode Applications 63",
+        7
+    ],
+    [
+        3,
+        "3.0 Chapter Objectives . . . . . . . 63",
+        7
+    ],
+    [
+        3,
+        "3.1 Introduction . . . . . . . 63",
+        7
+    ],
+    [
+        3,
+        "3.3 Clippers . . . . . . . . 80",
+        8
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 86",
+        8
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 86",
+        8
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 87",
+        8
+    ],
+    [
+        2,
+        "Chapter 4: Bipolar Junction Transistors (BJTs) 90",
+        8
+    ],
+    [
+        3,
+        "4.0 Chapter Objectives . . . . . . . 90",
+        8
+    ],
+    [
+        3,
+        "4.1 Introduction . . . . . . . 90",
+        8
+    ],
+    [
+        3,
+        "4.2 The Bipolar Junction Transistor . . . . . 90",
+        8
+    ],
+    [
+        3,
+        "4.3 BJT Collector Curves. . . . . . . 95",
+        8
+    ],
+    [
+        3,
+        "4.4 BJT Data Sheet Interpretation . . . . . 98",
+        8
+    ],
+    [
+        3,
+        "4.5 Ebers-Moll Model . . . . . . . 101",
+        8
+    ],
+    [
+        3,
+        "4.6 DC Load Lines . . . . . . . 104",
+        8
+    ],
+    [
+        3,
+        "4.7 BJT Switching and Driver Applications . . . . 106",
+        8
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 111",
+        8
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 112",
+        8
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 112",
+        8
+    ],
+    [
+        2,
+        "Chapter 5: BJT Biasing 116",
+        8
+    ],
+    [
+        3,
+        "5.0 Chapter Objectives . . . . . . . 116",
+        8
+    ],
+    [
+        3,
+        "5.1 Introduction . . . . . . . 116",
+        8
+    ],
+    [
+        3,
+        "5.2 The Need For Biasing . . . . . . 116",
+        8
+    ],
+    [
+        3,
+        "5.3 Two-Supply Emitter Bias . . . . . . 117",
+        8
+    ],
+    [
+        3,
+        "PNP Two-Supply Emitter Bias",
+        8
+    ],
+    [
+        3,
+        "5.4 Voltage Divider Bias . . . . . . 123",
+        8
+    ],
+    [
+        3,
+        "PNP Voltage Divider Bias",
+        8
+    ],
+    [
+        3,
+        "5.5 Feedback Biasing . . . . . . . 130",
+        8
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 135",
+        9
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 135",
+        9
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 136",
+        9
+    ],
+    [
+        2,
+        "Chapter 6: Amplifier Concepts 141",
+        9
+    ],
+    [
+        3,
+        "6.0 Chapter Objectives . . . . . . . 141",
+        9
+    ],
+    [
+        3,
+        "6.1 Introduction . . . . . . . 141",
+        9
+    ],
+    [
+        3,
+        "6.2 Amplifier Model . . . . . . . 141",
+        9
+    ],
+    [
+        3,
+        "6.3 Compliance and Distortion . . . . . . 144",
+        9
+    ],
+    [
+        3,
+        "6.4 Frequency Response and Noise . . . . . 149",
+        9
+    ],
+    [
+        3,
+        "6.5 Miller's Theorem.\t.\t.\t.\t.\t.\t.\t.\t 151",
+        9
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 154",
+        9
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 155",
+        9
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 155",
+        9
+    ],
+    [
+        2,
+        "Chapter 7: BJT Small Signal Amplifiers 158",
+        9
+    ],
+    [
+        3,
+        "7.0 Chapter Objectives . . . . . . . 158",
+        9
+    ],
+    [
+        3,
+        "7.1 Introduction . . . . . . . 158",
+        9
+    ],
+    [
+        3,
+        "7.2 Simplified AC Model of the BJT . . . . . 159",
+        9
+    ],
+    [
+        3,
+        "7.3 Common Emitter Amplifier . . . . . . 162",
+        9
+    ],
+    [
+        3,
+        "7.4 Common Collector Amplifier . . . . . 175",
+        9
+    ],
+    [
+        3,
+        "7.5 Common Base Amplifier . . . . . . 186",
+        9
+    ],
+    [
+        3,
+        "7.6 Multi-Stage Amplifiers . . . . . . 188",
+        9
+    ],
+    [
+        3,
+        "Direct Coupling",
+        9
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 191",
+        9
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 191",
+        9
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 192",
+        9
+    ],
+    [
+        2,
+        "Chapter 8: BJT Class A Power Amplifiers 199",
+        10
+    ],
+    [
+        3,
+        "8.0 Chapter Objectives . . . . . . . 199",
+        10
+    ],
+    [
+        3,
+        "8.1 Introduction . . . . . . . 199",
+        10
+    ],
+    [
+        3,
+        "8.2 Amplifier Classes . . . . . . . 199",
+        10
+    ],
+    [
+        3,
+        "8.3 Class A Operation and Load Lines . . . . . 200",
+        10
+    ],
+    [
+        3,
+        "8.4 Loudspeakers . . . . . . . 211",
+        10
+    ],
+    [
+        3,
+        "8.5 Power Transistor Data Sheet Interpretation . . . . 216",
+        10
+    ],
+    [
+        3,
+        "8.6 Heat Sinks . . . . . . . . 220",
+        10
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 226",
+        10
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 226",
+        10
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 226",
+        10
+    ],
+    [
+        2,
+        "Chapter 9: BJT Class B Power Amplifiers 231",
+        10
+    ],
+    [
+        3,
+        "9.0 Chapter Objectives . . . . . . . 231",
+        10
+    ],
+    [
+        3,
+        "9.1 Introduction . . . . . . . 231",
+        10
+    ],
+    [
+        3,
+        "9.2 The Class B Configuration . . . . . . 232",
+        10
+    ],
+    [
+        3,
+        "9.3 Extensions and Refinements . . . . . 251",
+        10
+    ],
+    [
+        3,
+        "Current Limiting",
+        10
+    ],
+    [
+        3,
+        "High Current Gain Configurations",
+        10
+    ],
+    [
+        3,
+        "Current Sharing",
+        10
+    ],
+    [
+        3,
+        "VBE Multiplier and Miller Capacitor",
+        10
+    ],
+    [
+        3,
+        "Bridging",
+        10
+    ],
+    [
+        3,
+        "Power Supply Bypassing",
+        10
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 259",
+        10
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 260",
+        10
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 260",
+        10
+    ],
+    [
+        2,
+        "Chapter 10: Junction Field Effect Transistors (JFETs) 266",
+        10
+    ],
+    [
+        3,
+        "10.0 Chapter Objectives . . . . . . 266",
+        10
+    ],
+    [
+        3,
+        "10.1 Introduction . . . . . . . 266",
+        10
+    ],
+    [
+        3,
+        "10.2 JFET Internals . . . . . . . 267",
+        10
+    ],
+    [
+        3,
+        "10.3 JFET Data Sheet Interpretation . . . . . 272",
+        10
+    ],
+    [
+        3,
+        "10.4 JFET Biasing . . . . . . . 275",
+        10
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 291",
+        11
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 292",
+        11
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 292",
+        11
+    ],
+    [
+        2,
+        "Chapter 11: JFET Small Signal Amplfiers 296",
+        11
+    ],
+    [
+        3,
+        "11.0 Chapter Objectives . . . . . . 296",
+        11
+    ],
+    [
+        3,
+        "11.1 Introduction . . . . . . . 296",
+        11
+    ],
+    [
+        3,
+        "11.2 Simplified AC Model of the JFET . . . . . 296",
+        11
+    ],
+    [
+        3,
+        "11.3 Common Source Amplifier . . . . . 297",
+        11
+    ],
+    [
+        3,
+        "11.4 Common Drain Amplifier . . . . . . 306",
+        11
+    ],
+    [
+        3,
+        "11.5 Common Gate Amplifier . . . . . . 309",
+        11
+    ],
+    [
+        3,
+        "11.6 Multi-stage and Combination Circuits . . . . 312",
+        11
+    ],
+    [
+        3,
+        "11.7 Ohmic Region Operation . . . . . . 314",
+        11
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 319",
+        11
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 320",
+        11
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 320",
+        11
+    ],
+    [
+        2,
+        "Chapter 12: Metal Oxide Semiconductor FETs (MOSFETs) 325",
+        11
+    ],
+    [
+        3,
+        "12.0 Chapter Objectives . . . . . . 325",
+        11
+    ],
+    [
+        3,
+        "12.1 Introduction . . . . . . . 325",
+        11
+    ],
+    [
+        3,
+        "12.2 The DE-MOSFET . . . . . . . 326",
+        11
+    ],
+    [
+        3,
+        "12.3 DE-MOSFET Biasing . . . . . . 329",
+        11
+    ],
+    [
+        3,
+        "12.4 The E-MOSFET . . . . . . . 332",
+        11
+    ],
+    [
+        3,
+        "12.5 E-MOSFET Data Sheet Interpretation . . . . 335",
+        11
+    ],
+    [
+        3,
+        "12.6 E-MOSFET Biasing . . . . . . . 338",
+        11
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 341",
+        11
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 342",
+        11
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 342",
+        11
+    ],
+    [
+        2,
+        "Chapter 13: MOSFET Small Signal Amplifiers 348",
+        12
+    ],
+    [
+        3,
+        "13.0 Chapter Objectives . . . . . . 348",
+        12
+    ],
+    [
+        3,
+        "13.1 Introduction . . . . . . . 348",
+        12
+    ],
+    [
+        3,
+        "13.2 MOSFET Common Source Amplifiers . . . . 348",
+        12
+    ],
+    [
+        3,
+        "13.3 MOSFET Common Drain Followers . . . . 356",
+        12
+    ],
+    [
+        3,
+        "13.4 MOSFET Common Gate Amplifiers . . . . 360",
+        12
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 360",
+        12
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 361",
+        12
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 361",
+        12
+    ],
+    [
+        2,
+        "Chapter 14: Class D Power Amplifiers 366",
+        12
+    ],
+    [
+        3,
+        "14.0 Chapter Objectives . . . . . . 366",
+        12
+    ],
+    [
+        3,
+        "14.1 Introduction . . . . . . . 366",
+        12
+    ],
+    [
+        3,
+        "14.2 Class D Basics . . . . . . . 367",
+        12
+    ],
+    [
+        3,
+        "14.3 Pulse Width Modulation . . . . . . 369",
+        12
+    ],
+    [
+        3,
+        "14.4 Output Configurations . . . . . . 372",
+        12
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 380",
+        12
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 381",
+        12
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 381",
+        12
+    ],
+    [
+        2,
+        "Chapter 15: Insulated Gate Bipolar Transistors (IGBTs) 382",
+        12
+    ],
+    [
+        3,
+        "15.0 Chapter Objectives . . . . . . 382",
+        12
+    ],
+    [
+        3,
+        "15.1 Introduction . . . . . . . 382",
+        12
+    ],
+    [
+        3,
+        "15.2 IGBT Internals . . . . . . . 383",
+        12
+    ],
+    [
+        3,
+        "15.3 IGBT Data Sheet Interpretation . . . . . 385",
+        12
+    ],
+    [
+        3,
+        "15.4 IGBT Applications . . . . . . . 393",
+        12
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 399",
+        12
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 400",
+        12
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 400",
+        12
+    ],
+    [
+        2,
+        "Chapter 16: Decibels and Bode Plots 402",
+        13
+    ],
+    [
+        3,
+        "16.0 Chapter Objectives . . . . . . 402",
+        13
+    ],
+    [
+        3,
+        "16.1 Introduction . . . . . . . 402",
+        13
+    ],
+    [
+        3,
+        "16.2 The Decibel . . . . . . . 402",
+        13
+    ],
+    [
+        3,
+        "16.3 Bode Plots . . . . . . . 413",
+        13
+    ],
+    [
+        3,
+        "16.4 Combining the Elements - Multi-Stage Effects . . . 423",
+        13
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 425",
+        13
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 425",
+        13
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 426",
+        13
+    ],
+    [
+        2,
+        "Chapter 17: Frequency Limits 429",
+        13
+    ],
+    [
+        3,
+        "17.0 Chapter Objectives . . . . . . 429",
+        13
+    ],
+    [
+        3,
+        "17.1 Introduction . . . . . . . 429",
+        13
+    ],
+    [
+        3,
+        "17.2 Low Frequency Response. . . . . . . 430",
+        13
+    ],
+    [
+        3,
+        "17.3 High Frequency Response . . . . . . 447",
+        13
+    ],
+    [
+        3,
+        "FET Amplifiers",
+        13
+    ],
+    [
+        3,
+        "Summary . . . . . . . . 465",
+        13
+    ],
+    [
+        3,
+        "Review Questions . . . . . . . 466",
+        13
+    ],
+    [
+        3,
+        "Problem Set . . . . . . . . 466",
+        13
+    ],
+    [
+        2,
+        "Appendices 474",
+        13
+    ],
+    [
+        3,
+        "A: Manufacturer's Data Sheet Links\t.\t.\t.\t.\t.\t 474",
+        13
+    ],
+    [
+        3,
+        "B: Standard Component Sizes . . . . . . 475",
+        13
+    ],
+    [
+        3,
+        "C: Answers to Selected Numbered Problems . . . . 476",
+        13
+    ],
+    [
+        3,
+        "D: Answers to Questions Not Asked . . . . . 483",
+        13
+    ],
+    [
+        1,
+        "1 Semiconductor Fundamentals",
+        14
+    ],
+    [
+        1,
+        "1.0 Chapter Learning Objectives",
+        14
+    ],
+    [
+        1,
+        "1.1 Introduction",
+        14
+    ],
+    [
+        2,
+        "First, a Little History",
+        14
+    ],
+    [
+        2,
+        "Variable Naming Convention",
+        15
+    ],
+    [
+        1,
+        "1.2 Atomic Structure",
+        16
+    ],
+    [
+        1,
+        "1.3 Crystals",
+        20
+    ],
+    [
+        1,
+        "1.4 Doped Materials",
+        23
+    ],
+    [
+        2,
+        "N-Type Material",
+        24
+    ],
+    [
+        2,
+        "P-Type Material",
+        25
+    ],
+    [
+        1,
+        "Summary",
+        27
+    ],
+    [
+        2,
+        "Review Questions",
+        27
+    ],
+    [
+        1,
+        "2 PN Junctions and Diodes",
+        29
+    ],
+    [
+        1,
+        "2.0 Chapter Learning Objectives",
+        29
+    ],
+    [
+        1,
+        "2.1 Introduction",
+        29
+    ],
+    [
+        1,
+        "2.2 The PN Junction",
+        30
+    ],
+    [
+        2,
+        "Forward-Bias",
+        31
+    ],
+    [
+        2,
+        "Reverse-Bias",
+        32
+    ],
+    [
+        2,
+        "Shockley Equation",
+        32
+    ],
+    [
+        1,
+        "2.3 Diode Data Sheet Interpretation",
+        35
+    ],
+    [
+        1,
+        "2.4 Diode Circuit Models",
+        39
+    ],
+    [
+        2,
+        "Example 2.1",
+        42
+    ],
+    [
+        2,
+        "Example 2.2",
+        43
+    ],
+    [
+        2,
+        "Example 2.3",
+        44
+    ],
+    [
+        2,
+        "Example 2.4",
+        44
+    ],
+    [
+        2,
+        "Computer Simulation",
+        45
+    ],
+    [
+        3,
+        "Example 2.5",
+        46
+    ],
+    [
+        1,
+        "2.5 Other Types of Diodes",
+        47
+    ],
+    [
+        2,
+        "Zener Diode",
+        47
+    ],
+    [
+        3,
+        "Example 2.6",
+        48
+    ],
+    [
+        2,
+        "Computer Simulation",
+        48
+    ],
+    [
+        2,
+        "Light Emitting Diode (LED) and Photodiode",
+        49
+    ],
+    [
+        3,
+        "Example 2.7",
+        53
+    ],
+    [
+        2,
+        "Schottky and Varactor Diodes",
+        54
+    ],
+    [
+        1,
+        "Summary",
+        55
+    ],
+    [
+        2,
+        "Review Questions",
+        56
+    ],
+    [
+        2,
+        "Problems",
+        56
+    ],
+    [
+        3,
+        "Analysis Problems",
+        56
+    ],
+    [
+        3,
+        "Challenge Problems",
+        58
+    ],
+    [
+        3,
+        "Design Problems",
+        59
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        59
+    ],
+    [
+        3,
+        "An Alternate Hypothesis Regarding PN Junctions",
+        60
+    ],
+    [
+        1,
+        "3 Diode Applications",
+        63
+    ],
+    [
+        1,
+        "3.0 Chapter Learning Objectives",
+        63
+    ],
+    [
+        1,
+        "3.1 Introduction",
+        63
+    ],
+    [
+        1,
+        "3.2 Rectification",
+        63
+    ],
+    [
+        2,
+        "Half-wave Rectification",
+        64
+    ],
+    [
+        2,
+        "Computer Simulation",
+        65
+    ],
+    [
+        2,
+        "A Note Regarding Transformers",
+        67
+    ],
+    [
+        2,
+        "Smoothing (Filtering) the Output",
+        67
+    ],
+    [
+        2,
+        "Computer Simulation",
+        68
+    ],
+    [
+        2,
+        "Full-wave Rectification",
+        72
+    ],
+    [
+        3,
+        "Example 3.1",
+        74
+    ],
+    [
+        2,
+        "Computer Simulation",
+        75
+    ],
+    [
+        2,
+        "Full-wave Bridge With Dual Outputs",
+        77
+    ],
+    [
+        2,
+        "Zener Regulation",
+        78
+    ],
+    [
+        3,
+        "Example 3.2",
+        79
+    ],
+    [
+        1,
+        "3.3 Clippers",
+        80
+    ],
+    [
+        2,
+        "Example 3.3",
+        81
+    ],
+    [
+        2,
+        "Computer Simulation",
+        82
+    ],
+    [
+        1,
+        "3.4 Clampers",
+        83
+    ],
+    [
+        2,
+        "Example 3.4",
+        84
+    ],
+    [
+        2,
+        "Computer Simulation",
+        85
+    ],
+    [
+        1,
+        "Summary",
+        86
+    ],
+    [
+        2,
+        "Review Questions",
+        86
+    ],
+    [
+        2,
+        "Problems",
+        87
+    ],
+    [
+        3,
+        "Analysis Problems",
+        87
+    ],
+    [
+        3,
+        "Design Problems",
+        89
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        89
+    ],
+    [
+        1,
+        "4 Bipolar Junction Transistors (BJTs)",
+        90
+    ],
+    [
+        1,
+        "4.0 Chapter Learning Objectives",
+        90
+    ],
+    [
+        1,
+        "4.1 Introduction",
+        90
+    ],
+    [
+        1,
+        "4.2 The Bipolar Junction Transistor",
+        90
+    ],
+    [
+        2,
+        "A Simple Two-Diode Model",
+        91
+    ],
+    [
+        2,
+        "Biasing the BJT",
+        92
+    ],
+    [
+        2,
+        "The PNP Bipolar Junction Transistor",
+        94
+    ],
+    [
+        1,
+        "4.3 BJT Collector Curves",
+        95
+    ],
+    [
+        2,
+        "Example 4.1",
+        96
+    ],
+    [
+        2,
+        "Rise in β and Early Voltage",
+        97
+    ],
+    [
+        1,
+        "4.4 BJT Data Sheet Interpretation",
+        98
+    ],
+    [
+        1,
+        "4.5 Ebers-Moll Model",
+        101
+    ],
+    [
+        2,
+        "Example 4.2",
+        102
+    ],
+    [
+        2,
+        "The preceding example illustrates that the place to start the analysis is in the base-emitter loop instead of the collector-emitter loop. This is because in the base-emitter loop we have the forward-biased base-emitter junction which has a known potential (approximately 0.7 volts). In contrast, the collector-emitter voltage is an unknown as it includes the reverse-biased collector-base junction. That voltage will depend on other circuit elements, most notably the collector resistor and associated supply.",
+        103
+    ],
+    [
+        2,
+        "β Variation Issues",
+        103
+    ],
+    [
+        1,
+        "4.6 DC Load Lines",
+        104
+    ],
+    [
+        1,
+        "4.7 BJT Switching and Driver Applications",
+        106
+    ],
+    [
+        2,
+        "The Saturating Switch",
+        106
+    ],
+    [
+        3,
+        "Example 4.3",
+        108
+    ],
+    [
+        2,
+        "There are many different applications for saturating switches. Just about anywhere you can imagine a relay being used, you can consider a transistor switch. The transistor switch has the advantages of small size, no moving parts to wear out and very fast switching speeds. Relays have the advantage for very high currents. Figure 4.22 shows an example of direct motor drive using a saturating BJT switch.",
+        108
+    ],
+    [
+        2,
+        "The Non-Saturating Driver",
+        109
+    ],
+    [
+        3,
+        "Example 4.4",
+        110
+    ],
+    [
+        2,
+        "The Zener Follower",
+        110
+    ],
+    [
+        1,
+        "Summary",
+        111
+    ],
+    [
+        2,
+        "Review Questions",
+        112
+    ],
+    [
+        2,
+        "Problems",
+        112
+    ],
+    [
+        3,
+        "Analysis Problems",
+        112
+    ],
+    [
+        3,
+        "Design Problems",
+        114
+    ],
+    [
+        3,
+        "Challenge Problems",
+        115
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        115
+    ],
+    [
+        1,
+        "5 BJT Biasing",
+        116
+    ],
+    [
+        1,
+        "5.0 Chapter Learning Objectives",
+        116
+    ],
+    [
+        1,
+        "5.1 Introduction",
+        116
+    ],
+    [
+        1,
+        "5.2 The Need For Biasing",
+        116
+    ],
+    [
+        1,
+        "5.3 Two-Supply Emitter Bias",
+        117
+    ],
+    [
+        2,
+        "Example 5.1",
+        119
+    ],
+    [
+        2,
+        "Verification of Stability",
+        120
+    ],
+    [
+        2,
+        "Computer Simulation",
+        120
+    ],
+    [
+        2,
+        "PNP Two-Supply Emitter Bias",
+        122
+    ],
+    [
+        3,
+        "Example 5.2",
+        122
+    ],
+    [
+        1,
+        "5.4 Voltage Divider Bias",
+        123
+    ],
+    [
+        2,
+        "Example 5.3",
+        125
+    ],
+    [
+        2,
+        "Verification of Stability",
+        127
+    ],
+    [
+        2,
+        "PNP Voltage Divider Bias",
+        127
+    ],
+    [
+        3,
+        "Example 5.4",
+        128
+    ],
+    [
+        1,
+        "5.5 Feedback Biasing",
+        130
+    ],
+    [
+        2,
+        "Collector Feedback Bias",
+        130
+    ],
+    [
+        3,
+        "Example 5.5",
+        131
+    ],
+    [
+        2,
+        "Emitter Feedback Bias",
+        132
+    ],
+    [
+        3,
+        "Example 5.6",
+        133
+    ],
+    [
+        2,
+        "Combination Feedback Bias",
+        134
+    ],
+    [
+        3,
+        "Example 5.7",
+        134
+    ],
+    [
+        1,
+        "Summary",
+        135
+    ],
+    [
+        2,
+        "Review Questions",
+        135
+    ],
+    [
+        2,
+        "Problems",
+        136
+    ],
+    [
+        3,
+        "Analysis Problems",
+        136
+    ],
+    [
+        3,
+        "Design Problems",
+        139
+    ],
+    [
+        3,
+        "Challenge Problems",
+        140
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        140
+    ],
+    [
+        1,
+        "6 Amplifier Concepts",
+        141
+    ],
+    [
+        1,
+        "6.0 Chapter Learning Objectives",
+        141
+    ],
+    [
+        1,
+        "6.1 Introduction",
+        141
+    ],
+    [
+        1,
+        "6.2 Amplifier Model",
+        141
+    ],
+    [
+        2,
+        "Loading Effects",
+        142
+    ],
+    [
+        3,
+        "Example 6.1",
+        143
+    ],
+    [
+        1,
+        "6.3 Compliance and Distortion",
+        144
+    ],
+    [
+        1,
+        "6.4 Frequency Response and Noise",
+        149
+    ],
+    [
+        1,
+        "6.5 Miller's Theorem",
+        151
+    ],
+    [
+        1,
+        "Summary",
+        154
+    ],
+    [
+        2,
+        "Review Questions",
+        155
+    ],
+    [
+        2,
+        "Problems",
+        155
+    ],
+    [
+        3,
+        "Analysis Problems",
+        155
+    ],
+    [
+        3,
+        "Challenge Problems",
+        157
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        157
+    ],
+    [
+        1,
+        "7 BJT Small Signal Amplifiers",
+        158
+    ],
+    [
+        1,
+        "7.0 Chapter Learning Objectives",
+        158
+    ],
+    [
+        1,
+        "7.1 Introduction",
+        158
+    ],
+    [
+        1,
+        "7.2 Simplified AC Model of the BJT",
+        159
+    ],
+    [
+        1,
+        "7.3 The Common Emitter Amplifier",
+        162
+    ],
+    [
+        2,
+        "Voltage Gain",
+        164
+    ],
+    [
+        2,
+        "Input Impedance",
+        164
+    ],
+    [
+        2,
+        "Output Impedance",
+        165
+    ],
+    [
+        3,
+        "Example 7.1",
+        165
+    ],
+    [
+        3,
+        "Example 7.2",
+        167
+    ],
+    [
+        3,
+        "Example 7.3",
+        168
+    ],
+    [
+        2,
+        "Computer Simulation",
+        170
+    ],
+    [
+        2,
+        "Power Supply Bypass and Decoupling",
+        174
+    ],
+    [
+        1,
+        "7.4 The Common Collector Amplifier",
+        175
+    ],
+    [
+        2,
+        "Voltage Gain",
+        177
+    ],
+    [
+        2,
+        "Input Impedance",
+        177
+    ],
+    [
+        2,
+        "Output Impedance",
+        177
+    ],
+    [
+        3,
+        "Example 7.4",
+        178
+    ],
+    [
+        2,
+        "A High Impedance Source: The Guitar Pickup",
+        180
+    ],
+    [
+        2,
+        "The Darlington Pair",
+        181
+    ],
+    [
+        3,
+        "Example 7.5",
+        182
+    ],
+    [
+        2,
+        "Computer Simulation",
+        183
+    ],
+    [
+        2,
+        "The Phase Splitter",
+        185
+    ],
+    [
+        1,
+        "7.5 The Common Base Amplifier",
+        186
+    ],
+    [
+        2,
+        " ",
+        187
+    ],
+    [
+        2,
+        "Voltage Gain",
+        187
+    ],
+    [
+        2,
+        "Input Impedance",
+        187
+    ],
+    [
+        2,
+        "Output Impedance",
+        187
+    ],
+    [
+        3,
+        "Example 7.6",
+        188
+    ],
+    [
+        1,
+        "7.6 Multi-Stage Amplifiers",
+        188
+    ],
+    [
+        2,
+        "Direct Coupling",
+        189
+    ],
+    [
+        1,
+        "Summary",
+        191
+    ],
+    [
+        2,
+        "Review Questions",
+        191
+    ],
+    [
+        2,
+        "Problems",
+        192
+    ],
+    [
+        3,
+        "Analysis Problems",
+        192
+    ],
+    [
+        3,
+        "Design Problems",
+        197
+    ],
+    [
+        3,
+        "Challenge Problems",
+        197
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        198
+    ],
+    [
+        1,
+        "8 BJT Class A Power Amplifiers",
+        199
+    ],
+    [
+        1,
+        "8.0 Chapter Learning Objectives",
+        199
+    ],
+    [
+        1,
+        "8.1 Introduction",
+        199
+    ],
+    [
+        1,
+        "8.2 Amplifier Classes",
+        199
+    ],
+    [
+        1,
+        "8.3 Class A Operation and Load Line",
+        200
+    ],
+    [
+        2,
+        "Example 8.1",
+        206
+    ],
+    [
+        2,
+        "Computer Simulation",
+        208
+    ],
+    [
+        1,
+        "8.4 Loudspeakers",
+        211
+    ],
+    [
+        2,
+        "Loudspeaker Impedance",
+        212
+    ],
+    [
+        1,
+        "8.5 Power Transistor Data Sheet Interpretation",
+        216
+    ],
+    [
+        2,
+        "Power Derating",
+        219
+    ],
+    [
+        3,
+        "Example 8.2",
+        219
+    ],
+    [
+        1,
+        "8.6 Heat Sinks",
+        220
+    ],
+    [
+        2,
+        "Thermal Resistance",
+        221
+    ],
+    [
+        3,
+        "Example 8.3",
+        225
+    ],
+    [
+        1,
+        "Summary",
+        226
+    ],
+    [
+        2,
+        "Review Questions",
+        226
+    ],
+    [
+        2,
+        "Problems",
+        226
+    ],
+    [
+        3,
+        "Analysis Problems",
+        226
+    ],
+    [
+        3,
+        "Design Problems",
+        230
+    ],
+    [
+        3,
+        "Challenge Problems",
+        230
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        230
+    ],
+    [
+        1,
+        "9 BJT Class B Power Amplifiers",
+        231
+    ],
+    [
+        1,
+        "9.0 Chapter Learning Objectives",
+        231
+    ],
+    [
+        1,
+        "9.1 Introduction",
+        231
+    ],
+    [
+        1,
+        "9.2 The Class B Configuration",
+        232
+    ],
+    [
+        2,
+        "Class AB Operation",
+        236
+    ],
+    [
+        2,
+        "The Current Mirror",
+        237
+    ],
+    [
+        2,
+        "Class B Circuit Maximums",
+        238
+    ],
+    [
+        2,
+        "Class B Power Dissipation",
+        239
+    ],
+    [
+        2,
+        "Class B Efficiency",
+        243
+    ],
+    [
+        3,
+        "Example 9.1",
+        244
+    ],
+    [
+        2,
+        "Computer Simulation",
+        245
+    ],
+    [
+        2,
+        "Direct Coupled Driver",
+        248
+    ],
+    [
+        3,
+        "Example 9.2",
+        249
+    ],
+    [
+        1,
+        "9.3 Extensions and Refinements",
+        251
+    ],
+    [
+        2,
+        "Current Limiting",
+        251
+    ],
+    [
+        2,
+        "High Current Gain Configurations",
+        253
+    ],
+    [
+        2,
+        "Current Sharing",
+        254
+    ],
+    [
+        2,
+        "VBE Multiplier and Miller Capacitor",
+        256
+    ],
+    [
+        2,
+        "Bridging",
+        257
+    ],
+    [
+        2,
+        "Power Supply Bypassing",
+        259
+    ],
+    [
+        1,
+        "Summary",
+        259
+    ],
+    [
+        2,
+        "Review Questions",
+        260
+    ],
+    [
+        2,
+        "Problems",
+        260
+    ],
+    [
+        3,
+        "Design Problems",
+        263
+    ],
+    [
+        3,
+        "Challenge Problems",
+        263
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        264
+    ],
+    [
+        1,
+        "10 Junction Field Effect Transistors (JFETs)",
+        266
+    ],
+    [
+        1,
+        "10.0 Chapter Learning Objectives",
+        266
+    ],
+    [
+        1,
+        "10.1 Introduction",
+        266
+    ],
+    [
+        1,
+        "10.2 JFET Internals",
+        267
+    ],
+    [
+        2,
+        "Example 10.1",
+        270
+    ],
+    [
+        1,
+        "10.3 JFET Data Sheet Interpretation",
+        272
+    ],
+    [
+        1,
+        "10.4 JFET Biasing",
+        275
+    ],
+    [
+        2,
+        "DC Model",
+        275
+    ],
+    [
+        2,
+        "Constant Voltage Bias",
+        276
+    ],
+    [
+        3,
+        "Example 10.2",
+        277
+    ],
+    [
+        2,
+        "Self Bias",
+        278
+    ],
+    [
+        3,
+        "Example 10.3",
+        281
+    ],
+    [
+        3,
+        "Example 10.4",
+        283
+    ],
+    [
+        2,
+        "Combination Bias",
+        283
+    ],
+    [
+        3,
+        "Example 10.5",
+        286
+    ],
+    [
+        3,
+        "Example 10.6",
+        287
+    ],
+    [
+        2,
+        "Constant Current Bias",
+        288
+    ],
+    [
+        3,
+        "Example 10.7",
+        289
+    ],
+    [
+        2,
+        "Computer Simulation",
+        290
+    ],
+    [
+        1,
+        "Summary",
+        291
+    ],
+    [
+        2,
+        "Review Questions",
+        292
+    ],
+    [
+        2,
+        "Problems",
+        292
+    ],
+    [
+        3,
+        "Analysis Problems",
+        292
+    ],
+    [
+        3,
+        "Design Problems",
+        293
+    ],
+    [
+        3,
+        "Challenge Problems",
+        294
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        294
+    ],
+    [
+        2,
+        "Department of Marginal Utility",
+        295
+    ],
+    [
+        1,
+        "11 JFET Small Signal Amplifiers",
+        296
+    ],
+    [
+        1,
+        "11.0 Chapter Learning Objectives",
+        296
+    ],
+    [
+        1,
+        "11.1 Introduction",
+        296
+    ],
+    [
+        1,
+        "11.2 Simplified AC Model of the JFET",
+        296
+    ],
+    [
+        1,
+        "11.3 Common Source Amplifier",
+        297
+    ],
+    [
+        2,
+        "Voltage Gain",
+        298
+    ],
+    [
+        2,
+        "Input Impedance",
+        298
+    ],
+    [
+        2,
+        "Output Impedance",
+        299
+    ],
+    [
+        3,
+        "Example 11.1",
+        300
+    ],
+    [
+        3,
+        "Example 11.2",
+        301
+    ],
+    [
+        2,
+        "Computer Simulation",
+        302
+    ],
+    [
+        1,
+        "11.4 Common Drain Amplifier",
+        306
+    ],
+    [
+        2,
+        "Voltage Gain",
+        306
+    ],
+    [
+        2,
+        "Input Impedance",
+        307
+    ],
+    [
+        2,
+        "Output Impedance",
+        307
+    ],
+    [
+        3,
+        "Example 11.3",
+        308
+    ],
+    [
+        3,
+        "Example 11.4",
+        309
+    ],
+    [
+        1,
+        "11.5 Common Gate Amplifier",
+        309
+    ],
+    [
+        2,
+        "Voltage Gain",
+        310
+    ],
+    [
+        2,
+        "Input Impedance",
+        311
+    ],
+    [
+        2,
+        "Output Impedance",
+        311
+    ],
+    [
+        3,
+        "Example 11.5",
+        312
+    ],
+    [
+        1,
+        "11.6 Multi-stage and Combination Circuits",
+        312
+    ],
+    [
+        1,
+        "11.7 Ohmic Region Operation",
+        314
+    ],
+    [
+        2,
+        "Example 11.6",
+        317
+    ],
+    [
+        2,
+        "Computer Simulation",
+        317
+    ],
+    [
+        1,
+        "Summary",
+        319
+    ],
+    [
+        2,
+        "Review Questions",
+        320
+    ],
+    [
+        2,
+        "Problems",
+        320
+    ],
+    [
+        3,
+        "Analysis Problems",
+        320
+    ],
+    [
+        3,
+        "Design Challenge Problems",
+        324
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        324
+    ],
+    [
+        1,
+        "12 Metal Oxide Semiconductor FETs (MOSFETs)",
+        325
+    ],
+    [
+        1,
+        "12.0 Chapter Learning Objectives",
+        325
+    ],
+    [
+        1,
+        "12.1 Introduction",
+        325
+    ],
+    [
+        1,
+        "12.2 The DE-MOSFET",
+        326
+    ],
+    [
+        1,
+        "12.3 DE-MOSFET Biasing",
+        329
+    ],
+    [
+        2,
+        "Zero Bias",
+        329
+    ],
+    [
+        3,
+        "Example 12.1",
+        330
+    ],
+    [
+        2,
+        "Voltage Divider Bias",
+        331
+    ],
+    [
+        3,
+        "Example 12.2",
+        331
+    ],
+    [
+        1,
+        "12.4 The E-MOSFET",
+        332
+    ],
+    [
+        1,
+        "12.5 E-MOSFET Data Sheet Interpretation",
+        335
+    ],
+    [
+        1,
+        "12.6 E-MOSFET Biasing",
+        338
+    ],
+    [
+        2,
+        "Voltage Divider Bias",
+        338
+    ],
+    [
+        3,
+        "Example 12.3",
+        339
+    ],
+    [
+        2,
+        "Drain Feedback Bias",
+        340
+    ],
+    [
+        3,
+        "Example 12.4",
+        340
+    ],
+    [
+        1,
+        "Summary",
+        341
+    ],
+    [
+        2,
+        "Review Questions",
+        342
+    ],
+    [
+        2,
+        "Problems",
+        342
+    ],
+    [
+        3,
+        "Analysis Problems",
+        342
+    ],
+    [
+        3,
+        "Design Problems",
+        345
+    ],
+    [
+        3,
+        "Challenge Problems",
+        346
+    ],
+    [
+        1,
+        "13 MOSFET Small Signal Amplifiers",
+        348
+    ],
+    [
+        1,
+        "13.0 Chapter Learning Objectives",
+        348
+    ],
+    [
+        1,
+        "13.1 Introduction",
+        348
+    ],
+    [
+        1,
+        "13.2 MOSFET Common Source Amplifiers",
+        348
+    ],
+    [
+        2,
+        "Voltage Gain",
+        349
+    ],
+    [
+        2,
+        "Input Impedance",
+        350
+    ],
+    [
+        2,
+        "Output Impedance",
+        350
+    ],
+    [
+        3,
+        "Example 13.1",
+        351
+    ],
+    [
+        2,
+        "Computer Simulation",
+        352
+    ],
+    [
+        3,
+        "Example 13.2",
+        354
+    ],
+    [
+        3,
+        "Example 13.3",
+        355
+    ],
+    [
+        1,
+        "13.3 MOSFET Common Drain Followers",
+        356
+    ],
+    [
+        2,
+        "Voltage Gain",
+        356
+    ],
+    [
+        2,
+        "Input Impedance",
+        357
+    ],
+    [
+        2,
+        "Output Impedance",
+        357
+    ],
+    [
+        3,
+        "Example 13.4",
+        358
+    ],
+    [
+        3,
+        "Example 13.5",
+        359
+    ],
+    [
+        1,
+        "13.4 MOSFET Common Gate Amplifiers",
+        360
+    ],
+    [
+        1,
+        "Summary",
+        360
+    ],
+    [
+        2,
+        "Review Questions",
+        361
+    ],
+    [
+        2,
+        "Problems",
+        361
+    ],
+    [
+        3,
+        "Analysis Problems",
+        361
+    ],
+    [
+        3,
+        "Design Problems",
+        364
+    ],
+    [
+        3,
+        "Challenge Problems",
+        364
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        365
+    ],
+    [
+        1,
+        "14 Class D Power Amplifiers",
+        366
+    ],
+    [
+        1,
+        "14.0 Chapter Learning Objectives",
+        366
+    ],
+    [
+        1,
+        "14.1 Introduction",
+        366
+    ],
+    [
+        1,
+        "14.2 Class D Basics",
+        367
+    ],
+    [
+        1,
+        "14.3 Pulse Width Modulation",
+        369
+    ],
+    [
+        2,
+        "Reconstituting the Output",
+        371
+    ],
+    [
+        1,
+        "14.4 Output Configurations",
+        372
+    ],
+    [
+        2,
+        "Example 14.1",
+        375
+    ],
+    [
+        2,
+        "Practical Concerns",
+        375
+    ],
+    [
+        2,
+        "Computer Simulation",
+        377
+    ],
+    [
+        1,
+        "Summary",
+        380
+    ],
+    [
+        2,
+        "Review Questions",
+        381
+    ],
+    [
+        2,
+        "Problems",
+        381
+    ],
+    [
+        3,
+        "Analysis Problems",
+        381
+    ],
+    [
+        1,
+        "15 Insulated Gate Bipolar Transistors (IGBTs)",
+        382
+    ],
+    [
+        1,
+        "15.0 Chapter Learning Objectives",
+        382
+    ],
+    [
+        1,
+        "15.1 Introduction",
+        382
+    ],
+    [
+        1,
+        "15.2 IGBT Internals",
+        383
+    ],
+    [
+        1,
+        "15.3 IGBT Data Sheet Interpretation",
+        385
+    ],
+    [
+        2,
+        "Computer Simulation",
+        390
+    ],
+    [
+        1,
+        "15.4 IGBT Applications",
+        393
+    ],
+    [
+        2,
+        "Induction Heating",
+        393
+    ],
+    [
+        2,
+        "DC-to-AC Inversion",
+        395
+    ],
+    [
+        2,
+        "Motor Control",
+        396
+    ],
+    [
+        2,
+        "DC-to-DC Conversion",
+        397
+    ],
+    [
+        1,
+        "Summary",
+        399
+    ],
+    [
+        2,
+        "Review Questions",
+        400
+    ],
+    [
+        2,
+        "Problems",
+        400
+    ],
+    [
+        3,
+        "Analysis Problems",
+        400
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        401
+    ],
+    [
+        1,
+        "16.0 Chapter Learning Objectives",
+        402
+    ],
+    [
+        1,
+        "16.1 Introduction",
+        402
+    ],
+    [
+        1,
+        "16.2 The Decibel",
+        402
+    ],
+    [
+        2,
+        "Decibel Representation of Power and Voltage Gains",
+        402
+    ],
+    [
+        3,
+        "Example 16.1",
+        405
+    ],
+    [
+        3,
+        "Example 16.2",
+        405
+    ],
+    [
+        3,
+        "Example 16.3",
+        406
+    ],
+    [
+        3,
+        "Example 16.4",
+        407
+    ],
+    [
+        3,
+        "Example 16.5",
+        408
+    ],
+    [
+        3,
+        "Example 16.6",
+        408
+    ],
+    [
+        2,
+        "Signal Representation in dBW and dBV",
+        409
+    ],
+    [
+        3,
+        "Example 16.7",
+        409
+    ],
+    [
+        3,
+        "Example 16.8",
+        409
+    ],
+    [
+        3,
+        "Example 16.9",
+        410
+    ],
+    [
+        3,
+        "Example 16.10",
+        411
+    ],
+    [
+        3,
+        "Example 16.11",
+        411
+    ],
+    [
+        3,
+        "Example 16.12",
+        411
+    ],
+    [
+        2,
+        "Items Of Interest In The Laboratory",
+        412
+    ],
+    [
+        1,
+        "16.3 Bode Plots",
+        413
+    ],
+    [
+        2,
+        "Lead Network Gain Response",
+        414
+    ],
+    [
+        3,
+        "Example 16.13",
+        416
+    ],
+    [
+        2,
+        "Lead Network Phase Response",
+        416
+    ],
+    [
+        3,
+        "Example 16.14",
+        418
+    ],
+    [
+        3,
+        "Example 16.15",
+        420
+    ],
+    [
+        2,
+        "Rise Time versus Bandwidth",
+        421
+    ],
+    [
+        3,
+        "Example 16.16",
+        423
+    ],
+    [
+        1,
+        "16.4 Combining the Elements - Multi-Stage Effects",
+        423
+    ],
+    [
+        2,
+        "Example 16.17",
+        424
+    ],
+    [
+        1,
+        "Summary",
+        425
+    ],
+    [
+        2,
+        "Review Questions",
+        425
+    ],
+    [
+        2,
+        "Problems",
+        426
+    ],
+    [
+        3,
+        "Analysis Problems - dB emphasis",
+        426
+    ],
+    [
+        3,
+        "Analysis Problems - Bode plot emphasis",
+        427
+    ],
+    [
+        2,
+        "Challenge Problems",
+        428
+    ],
+    [
+        2,
+        "Simulation Problems",
+        428
+    ],
+    [
+        1,
+        "17.0 Chapter Learning Objectives",
+        429
+    ],
+    [
+        1,
+        "17.1 Introduction",
+        429
+    ],
+    [
+        1,
+        "17.2 Low Frequency Response",
+        430
+    ],
+    [
+        2,
+        "Lead Networks",
+        430
+    ],
+    [
+        2,
+        "BJT Amplifiers",
+        430
+    ],
+    [
+        3,
+        "Common Emitter",
+        430
+    ],
+    [
+        3,
+        "Example 17.1",
+        434
+    ],
+    [
+        2,
+        "Computer Simulation",
+        435
+    ],
+    [
+        3,
+        "Common Collector (Emitter Follower)",
+        438
+    ],
+    [
+        3,
+        "Example 17.2",
+        439
+    ],
+    [
+        3,
+        "Common Base",
+        440
+    ],
+    [
+        2,
+        "FET Amplifiers",
+        441
+    ],
+    [
+        3,
+        "Common Source",
+        441
+    ],
+    [
+        3,
+        "Example 17.3",
+        443
+    ],
+    [
+        3,
+        "Common Drain (Source Follower)",
+        444
+    ],
+    [
+        3,
+        "Example 17.4",
+        445
+    ],
+    [
+        3,
+        "Common Gate",
+        446
+    ],
+    [
+        1,
+        "17.3 High Frequency Response",
+        447
+    ],
+    [
+        2,
+        "Lag Networks",
+        447
+    ],
+    [
+        2,
+        "BJT Amplifiers",
+        448
+    ],
+    [
+        3,
+        "Example 17.5",
+        452
+    ],
+    [
+        2,
+        "FET Amplifiers",
+        454
+    ],
+    [
+        3,
+        "Example 17.6",
+        458
+    ],
+    [
+        2,
+        "Computer Simulation",
+        460
+    ],
+    [
+        3,
+        "Example 17.7",
+        463
+    ],
+    [
+        1,
+        "Summary",
+        465
+    ],
+    [
+        2,
+        "Review Questions",
+        466
+    ],
+    [
+        2,
+        "Problems",
+        466
+    ],
+    [
+        3,
+        "Analysis Problems",
+        466
+    ],
+    [
+        3,
+        "Design Problems",
+        472
+    ],
+    [
+        3,
+        "Challenge Problems",
+        472
+    ],
+    [
+        3,
+        "Computer Simulation Problems",
+        473
+    ],
+    [
+        1,
+        "Appendix A",
+        474
+    ],
+    [
+        2,
+        "Manufacturer's Data Sheet Links",
+        474
+    ],
+    [
+        3,
+        "Diodes",
+        474
+    ],
+    [
+        3,
+        "LED",
+        474
+    ],
+    [
+        3,
+        "Transistors",
+        474
+    ],
+    [
+        1,
+        "Appendix B",
+        475
+    ],
+    [
+        2,
+        "Standard Component Sizes",
+        475
+    ],
+    [
+        1,
+        "Appendix C",
+        476
+    ],
+    [
+        2,
+        "Answers to Selected Numbered Problems",
+        476
+    ],
+    [
+        2,
+        "Chapter 2",
+        476
+    ],
+    [
+        2,
+        "Chapter 3",
+        476
+    ],
+    [
+        2,
+        "Chapter 4",
+        476
+    ],
+    [
+        2,
+        "Chapter 5",
+        477
+    ],
+    [
+        2,
+        "Chapter 6",
+        477
+    ],
+    [
+        2,
+        "Chapter 7",
+        477
+    ],
+    [
+        2,
+        "Chapter 8",
+        478
+    ],
+    [
+        2,
+        "Chapter 9",
+        478
+    ],
+    [
+        2,
+        "Chapter 10",
+        478
+    ],
+    [
+        2,
+        "Chapter 11",
+        479
+    ],
+    [
+        2,
+        "Chapter 12",
+        479
+    ],
+    [
+        2,
+        "Chapter 13",
+        479
+    ],
+    [
+        2,
+        "Chapter 14",
+        480
+    ],
+    [
+        2,
+        "Chapter 15",
+        480
+    ],
+    [
+        2,
+        "Chapter 16",
+        480
+    ],
+    [
+        2,
+        "Chapter 17",
+        482
+    ],
+    [
+        1,
+        "Appendix D",
+        483
+    ],
+    [
+        2,
+        "“There is life beyond the cymbals.”",
+        483
+    ],
+    [
+        2,
+        "Autumn Bread",
+        483
+    ]
+]

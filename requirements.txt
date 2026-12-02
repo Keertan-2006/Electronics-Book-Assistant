@@ -1,7 +1,14 @@
 pymupdf
-sentence-transformers
+pymupdf4llm
+marker-pdf
 numpy
+torch
+transformers
+sentence-transformers
+huggingface-hub
 faiss-cpu
 rank-bm25
+google-genai
+python-dotenv
 sympy
-transformers
+streamlit

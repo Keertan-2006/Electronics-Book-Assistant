@@ -1,0 +1,37 @@
+{
+    "extractor": "marker",
+    "device": "cpu",
+    "test_mode": false,
+    "total_books": 2,
+    "total_pdf_pages": 859,
+    "total_extracted_pages": 859,
+    "total_empty_pages": 0,
+    "total_flagged_pages": 0,
+    "model_loading_time": 2.89,
+    "total_extraction_time": 1437.15,
+    "total_time": 1440.32,
+    "books": [
+        {
+            "book": "DC Electrical Circuit Analysis - James M. Fiore",
+            "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+            "total_pdf_pages": 374,
+            "extracted_pages": 374,
+            "total_characters": 710856,
+            "total_words": 123285,
+            "empty_pages": 0,
+            "flagged_pages": [],
+            "extraction_time": 443.86
+        },
+        {
+            "book": "Semiconductor Devices - James M. Fiore",
+            "filename": "Fiore_Semiconductor_Devices.pdf",
+            "total_pdf_pages": 485,
+            "extracted_pages": 485,
+            "total_characters": 901311,
+            "total_words": 158945,
+            "empty_pages": 0,
+            "flagged_pages": [],
+            "extraction_time": 993.29
+        }
+    ]
+}

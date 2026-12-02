@@ -1,0 +1,56 @@
+{
+    "extractor": "pymupdf4llm",
+    "test_mode": false,
+    "total_books": 2,
+    "total_pdf_pages": 859,
+    "total_extracted_pages": 859,
+    "total_empty_pages": 0,
+    "total_flagged_pages": 3,
+    "total_time": 425.25,
+    "books": [
+        {
+            "book": "DC Electrical Circuit Analysis - James M. Fiore",
+            "filename": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+            "total_pdf_pages": 374,
+            "extracted_pages": 374,
+            "bookmarks": 488,
+            "total_characters": 656861,
+            "total_words": 111007,
+            "empty_pages": 0,
+            "flagged_pages": [
+                {
+                    "page": 6,
+                    "flags": [
+                        "private_use_character"
+                    ]
+                },
+                {
+                    "page": 361,
+                    "flags": [
+                        "private_use_character"
+                    ]
+                }
+            ],
+            "extraction_time": 191.67
+        },
+        {
+            "book": "Semiconductor Devices - James M. Fiore",
+            "filename": "Fiore_Semiconductor_Devices.pdf",
+            "total_pdf_pages": 485,
+            "extracted_pages": 485,
+            "bookmarks": 639,
+            "total_characters": 764138,
+            "total_words": 131276,
+            "empty_pages": 0,
+            "flagged_pages": [
+                {
+                    "page": 6,
+                    "flags": [
+                        "private_use_character"
+                    ]
+                }
+            ],
+            "extraction_time": 233.58
+        }
+    ]
+}

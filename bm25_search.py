@@ -1,68 +1,265 @@
 import re
 import unicodedata
-import numpy as np
+
 from rank_bm25 import BM25Okapi
+
 from search import chunks
 
 
-def tokenize(text):
+# ==========================================
+# ELECTRONICS TERMINOLOGY
+# ==========================================
 
-    # Preserve distinction before normalization
+ALIASES = {
+
+    "kirchhoff current law": "kcl",
+
+    "kirchhoff voltage law": "kvl",
+
+    "bipolar junction transistor": "bjt",
+
+    "field effect transistor": "fet",
+
+    "metal oxide semiconductor field effect transistor": "mosfet",
+
+    "operational amplifier": "opamp",
+
+    "light emitting diode": "led",
+
+    "root mean square": "rms",
+
+    "alternating current": "ac",
+
+    "direct current": "dc",
+
+    "peak inverse voltage": "piv",
+
+    "power supply rejection ratio": "psrr",
+
+    "common mode rejection ratio": "cmrr"
+
+}
+
+
+# ==========================================
+# NORMALIZATION
+# ==========================================
+
+def normalize_text(text):
+
     text = text.replace("Ω", "ohm")
-    text = text.replace("Ω", "ohm")
-    text = text.replace("ω", "angularfrequency")
 
-    text = unicodedata.normalize("NFKC", text)
+    text = text.replace("Ω", "ohm")
+
+    text = text.replace("ω", " angularfrequency ")
+
+    text = text.replace("µ", "u")
+
+    text = text.replace("μ", "u")
+
+    text = text.replace("−", "-")
+
+    text = text.replace("–", "-")
+
+    text = text.replace("’", "'")
+
+    text = unicodedata.normalize(
+        "NFKD",
+        text
+    )
+
+    text = "".join(
+
+        character
+
+        for character in text
+
+        if not unicodedata.combining(character)
+
+    )
 
     text = text.lower()
 
-    text = text.replace("μ", "u")
-    text = text.replace("µ", "u")
+    # Remove possessive endings.
 
-    # Separate numbers from units
+    text = re.sub(
+        r"\b([a-z]+)'s\b",
+        r"\1",
+        text
+    )
+
+    # Separate numbers and units.
+    # Example: 10kohm -> 10 kohm
+
     text = re.sub(
         r"(?<=\d)(?=[a-z])",
         " ",
         text
     )
 
-    return re.findall(r"\w+", text)
+    # Normalize hyphenated terms.
+
+    text = re.sub(
+        r"(?<=[a-z])-(?=[a-z])",
+        " ",
+        text
+    )
+
+    return text
 
 
-def keyword_search(question, top_k=5):
+# ==========================================
+# TOKENIZER
+# ==========================================
 
-    tokens = tokenize(question)
+def tokenize(text):
 
-    if not tokens or top_k <= 0:
+    normalized = normalize_text(text)
+
+    tokens = re.findall(
+        r"\w+",
+        normalized
+    )
+
+    additional_tokens = []
+
+    # Include compact variable names.
+    # Example: v_be -> vbe
+
+    for token in tokens:
+
+        if "_" in token:
+
+            additional_tokens.append(
+                token.replace("_", "")
+            )
+
+    # Add abbreviations and full-form aliases.
+
+    phrase_text = " ".join(tokens)
+
+    token_set = set(tokens)
+
+    for phrase, abbreviation in ALIASES.items():
+
+        if re.search(
+            rf"\b{re.escape(phrase)}\b",
+            phrase_text
+        ):
+
+            additional_tokens.append(
+                abbreviation
+            )
+
+        elif abbreviation in token_set:
+
+            additional_tokens.extend(
+                phrase.split()
+            )
+
+    return tokens + additional_tokens
+
+
+# ==========================================
+# BUILD BM25 CORPUS
+# ==========================================
+
+def build_document(chunk):
+
+    return chunk.get(
+        "embedding_text",
+        chunk["text"]
+    )
+
+
+print("Building BM25 keyword index...")
+
+tokenized_corpus = [
+
+    tokenize(build_document(chunk))
+
+    for chunk in chunks
+
+]
+
+bm25 = BM25Okapi(tokenized_corpus)
+
+print("BM25 index ready.")
+
+
+# ==========================================
+# KEYWORD SEARCH
+# ==========================================
+
+def bm25_search(question, top_k=5):
+
+    if top_k <= 0:
+
         return []
 
-    scores = bm25.get_scores(tokens)
+    query_tokens = tokenize(question)
 
-    indices = np.argsort(scores)[::-1][:top_k]
+    if not query_tokens:
+
+        return []
+
+    scores = bm25.get_scores(
+        query_tokens
+    )
+
+    ranked_indices = sorted(
+
+        range(len(scores)),
+
+        key=lambda i: scores[i],
+
+        reverse=True
+
+    )
 
     results = []
 
-    for idx in indices:
+    for chunk_id in ranked_indices:
 
-        if scores[idx] <= 0:
+        score = float(scores[chunk_id])
+
+        if score <= 0:
+
             continue
 
-        chunk = chunks[idx].copy()
-        chunk["score"] = float(scores[idx])
+        result = chunks[chunk_id].copy()
 
-        results.append(chunk)
+        result["score"] = score
+
+        result["bm25_score"] = score
+
+        results.append(result)
+
+        if len(results) >= top_k:
+
+            break
 
     return results
 
 
+# ==========================================
+# TEST
+# ==========================================
+
 if __name__ == "__main__":
 
-    question = input("Ask a question: ")
+    question = input("Question: ")
 
-    for result in keyword_search(question):
-        print(
-            result["book"],
-            result["page"],
-            round(result["score"], 4)
-        )
-        print(result["text"], "\n")
+    print("\nQuery tokens:")
+
+    print(tokenize(question))
+
+    for result in bm25_search(question):
+
+        print("\nBook:", result["book"])
+
+        print("Page:", result["page"])
+
+        print("Score:", result["score"])
+
+        print(result["text"][:500])

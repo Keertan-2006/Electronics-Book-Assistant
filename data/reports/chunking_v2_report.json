@@ -1,0 +1,14 @@
+{
+  "total_pages": 859,
+  "total_chunks": 1419,
+  "skipped_pages": 2,
+  "average_chunk_tokens": 236.94,
+  "maximum_chunk_tokens": 446,
+  "minimum_chunk_tokens": 10,
+  "maximum_embedding_tokens": 477,
+  "chunks_by_book": {
+    "DC Electrical Circuit Analysis - James M. Fiore": 647,
+    "Semiconductor Devices - James M. Fiore": 772
+  },
+  "execution_time": 15.75
+}
